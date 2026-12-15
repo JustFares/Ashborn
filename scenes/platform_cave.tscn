@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b6cmvx3cv1keu"]
+
+[ext_resource type="Texture2D" uid="uid://ufihglpqvcm" path="res://assets/grotte/platforms.png" id="1_mahti"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nlgqw"]
+size = Vector2(32, 8)
+
+[node name="Platform" type="AnimatableBody2D" unique_id=703136466]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=763924571]
+texture = ExtResource("1_mahti")
+region_enabled = true
+region_rect = Rect2(16, 0, 32, 9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1952137707]
+shape = SubResource("RectangleShape2D_nlgqw")
+one_way_collision = true

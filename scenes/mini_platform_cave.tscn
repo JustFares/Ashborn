@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://gltnm1qkv1go"]
+
+[ext_resource type="Texture2D" uid="uid://ufihglpqvcm" path="res://assets/grotte/platforms.png" id="1_ev3en"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c4tml"]
+size = Vector2(14, 7)
+
+[node name="mini_platform_cave" type="AnimatableBody2D" unique_id=1554860767]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1721130619]
+texture = ExtResource("1_ev3en")
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=392173049]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_c4tml")
+one_way_collision = true

@@ -1,0 +1,270 @@
+[gd_scene format=3 uid="uid://bd6ajj8vgcja4"]
+
+[ext_resource type="Script" uid="uid://dbeqxbjl6wj5t" path="res://scripts/settings.gd" id="1_4ppmf"]
+[ext_resource type="Shader" uid="uid://bnmvhvpsgscsu" path="res://new_shader.gdshader" id="2_uhhto"]
+[ext_resource type="Texture2D" uid="uid://bi8wic7sfbr4v" path="res://assets/UI/Buttons/rectangle/settings.png" id="3_1g033"]
+[ext_resource type="Texture2D" uid="uid://bnijecr11wrvg" path="res://assets/UI/Buttons/setting/slide/grabber.png" id="4_01roj"]
+[ext_resource type="Texture2D" uid="uid://cw6oahir7i0um" path="res://assets/UI/Buttons/setting/slide/empty.png" id="5_wqwn7"]
+[ext_resource type="Texture2D" uid="uid://bobgqer0m0cks" path="res://assets/UI/Buttons/setting/slide/filled.png" id="6_oe2nd"]
+[ext_resource type="FontFile" uid="uid://gjcrj08hdj1y" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="7_7kvyq"]
+[ext_resource type="Texture2D" uid="uid://vl5mkv6osnpy" path="res://assets/UI/Buttons/rectangle/Normal.png" id="8_ql1j0"]
+[ext_resource type="Texture2D" uid="uid://d15kkmsntanfg" path="res://assets/UI/Buttons/rectangle/Pressed.png" id="9_6dbjw"]
+[ext_resource type="Texture2D" uid="uid://bha6haqrvecc3" path="res://assets/UI/Buttons/rectangle/Hover.png" id="10_g5y2q"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_k00b3"]
+shader = ExtResource("2_uhhto")
+shader_parameter/lod = 0.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aisiw"]
+texture = ExtResource("5_wqwn7")
+texture_margin_top = 35.0
+texture_margin_bottom = 15.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_f1e71"]
+texture = ExtResource("6_oe2nd")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gcetw"]
+texture = ExtResource("6_oe2nd")
+
+[sub_resource type="Animation" id="Animation_i24gk"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:material:shader_parameter/lod")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0, -0.15, 0, 0.15, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SettingsPanel:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_3gwh8"]
+resource_name = "blursettings"
+length = 0.3
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect:material:shader_parameter/lod")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 2),
+"points": PackedFloat32Array(0, -0.15, 0, 0.15, 0, 0.86500007, -0.050000004, -0.14416668, 0, 0),
+"times": PackedFloat32Array(0, 0.3)
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SettingsPanel:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_q4e06"]
+_data = {
+&"RESET": SubResource("Animation_i24gk"),
+&"blursettings": SubResource("Animation_3gwh8")
+}
+
+[node name="settings" type="Control" unique_id=1374126436]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_4ppmf")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1874064809]
+material = SubResource("ShaderMaterial_k00b3")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SettingsPanel" type="TextureRect" parent="." unique_id=779647859]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 403.0
+offset_top = 69.0
+offset_right = 741.0
+offset_bottom = 573.0
+texture = ExtResource("3_1g033")
+expand_mode = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="SettingsPanel" unique_id=97707849]
+layout_mode = 0
+offset_right = 735.5556
+offset_bottom = 1093.3334
+scale = Vector2(0.45, 0.45)
+
+[node name="Control" type="Control" parent="SettingsPanel/MarginContainer" unique_id=1253829649]
+layout_mode = 2
+
+[node name="MusicVolume" type="HSlider" parent="SettingsPanel/MarginContainer/Control" unique_id=738858159]
+custom_minimum_size = Vector2(540, 0)
+layout_mode = 0
+offset_left = 111.111084
+offset_top = 302.22223
+offset_right = 651.1111
+offset_bottom = 410.22223
+theme_override_icons/grabber = ExtResource("4_01roj")
+theme_override_icons/grabber_highlight = ExtResource("4_01roj")
+theme_override_styles/slider = SubResource("StyleBoxTexture_aisiw")
+theme_override_styles/grabber_area = SubResource("StyleBoxTexture_f1e71")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxTexture_gcetw")
+max_value = 1.0
+step = 0.05
+value = 0.5
+
+[node name="Label" type="Label" parent="SettingsPanel/MarginContainer/Control/MusicVolume" unique_id=2037260121]
+layout_mode = 0
+offset_left = -6.666667
+offset_top = -24.444443
+offset_right = 330.33334
+offset_bottom = 22.222214
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_7kvyq")
+theme_override_font_sizes/font_size = 30
+text = "Music Volume"
+
+[node name="Label3" type="Label" parent="SettingsPanel/MarginContainer/Control/MusicVolume" unique_id=141647891]
+layout_mode = 0
+offset_left = 440.00003
+offset_top = 93.33334
+offset_right = 571.0
+offset_bottom = 119.33334
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_7kvyq")
+theme_override_font_sizes/font_size = 25
+text = "100 %"
+
+[node name="Label4" type="Label" parent="SettingsPanel/MarginContainer/Control/MusicVolume" unique_id=2089101988]
+layout_mode = 0
+offset_left = -2.2222214
+offset_top = 93.33334
+offset_right = 80.00001
+offset_bottom = 119.33334
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_7kvyq")
+theme_override_font_sizes/font_size = 25
+text = "0 %"
+
+[node name="SFXVolume" type="HSlider" parent="SettingsPanel/MarginContainer/Control" unique_id=674610547]
+custom_minimum_size = Vector2(540, 0)
+layout_mode = 0
+offset_left = 111.111084
+offset_top = 508.88892
+offset_right = 651.1111
+offset_bottom = 616.8889
+theme_override_icons/grabber = ExtResource("4_01roj")
+theme_override_icons/grabber_highlight = ExtResource("4_01roj")
+theme_override_styles/slider = SubResource("StyleBoxTexture_aisiw")
+theme_override_styles/grabber_area = SubResource("StyleBoxTexture_f1e71")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxTexture_gcetw")
+max_value = 1.0
+step = 0.05
+value = 0.5
+
+[node name="Label2" type="Label" parent="SettingsPanel/MarginContainer/Control/SFXVolume" unique_id=1675639518]
+layout_mode = 0
+offset_left = -6.666626
+offset_top = -22.222214
+offset_right = 330.33337
+offset_bottom = 24.444443
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_7kvyq")
+theme_override_font_sizes/font_size = 30
+text = "SFX Volume"
+
+[node name="Label5" type="Label" parent="SettingsPanel/MarginContainer/Control/SFXVolume" unique_id=747026332]
+layout_mode = 0
+offset_left = 440.00006
+offset_top = 88.888885
+offset_right = 571.00006
+offset_bottom = 114.888885
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_7kvyq")
+theme_override_font_sizes/font_size = 25
+text = "100 %"
+
+[node name="Label6" type="Label" parent="SettingsPanel/MarginContainer/Control/SFXVolume" unique_id=2146322954]
+layout_mode = 0
+offset_left = -2.222168
+offset_top = 91.111115
+offset_right = 80.00006
+offset_bottom = 117.111115
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_7kvyq")
+theme_override_font_sizes/font_size = 25
+text = "0 %"
+
+[node name="Fullscrean" type="CheckButton" parent="SettingsPanel/MarginContainer/Control" unique_id=239263328]
+layout_mode = 0
+offset_left = 457.77777
+offset_top = 686.6667
+offset_right = 501.77777
+offset_bottom = 710.6667
+scale = Vector2(5, 5)
+
+[node name="Label3" type="Label" parent="SettingsPanel/MarginContainer/Control/Fullscrean" unique_id=1496498497]
+layout_mode = 0
+offset_left = -67.111115
+offset_top = 7.5555553
+offset_right = -0.1111145
+offset_bottom = 15.555555
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_7kvyq")
+theme_override_font_sizes/font_size = 7
+text = "Fullscreen"
+
+[node name="Back" type="TextureButton" parent="SettingsPanel/MarginContainer/Control" unique_id=1602314579]
+layout_mode = 0
+offset_left = 257.7787
+offset_top = 866.6666
+offset_right = 595.7787
+offset_bottom = 994.6667
+texture_normal = ExtResource("8_ql1j0")
+texture_pressed = ExtResource("9_6dbjw")
+texture_hover = ExtResource("10_g5y2q")
+
+[node name="Label" type="Label" parent="SettingsPanel/MarginContainer/Control/Back" unique_id=390977435]
+layout_mode = 0
+offset_left = 64.44444
+offset_top = 35.555557
+offset_right = 264.44446
+offset_bottom = 86.55556
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("7_7kvyq")
+theme_override_font_sizes/font_size = 50
+text = "BACK"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=239061703]
+libraries/ = SubResource("AnimationLibrary_q4e06")
+
+[connection signal="value_changed" from="SettingsPanel/MarginContainer/Control/MusicVolume" to="." method="_on_music_volume_value_changed"]
+[connection signal="value_changed" from="SettingsPanel/MarginContainer/Control/SFXVolume" to="." method="_on_sfx_volume_value_changed"]
+[connection signal="toggled" from="SettingsPanel/MarginContainer/Control/Fullscrean" to="." method="_on_fullscrean_toggled"]
+[connection signal="pressed" from="SettingsPanel/MarginContainer/Control/Back" to="." method="_on_back_pressed"]

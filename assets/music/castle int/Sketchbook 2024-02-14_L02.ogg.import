@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bedh1ggfwadcl"
+path="res://.godot/imported/Sketchbook 2024-02-14_L02.ogg-5ef554679d6a204baa41e5eec5c97a2a.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/castle int/Sketchbook 2024-02-14_L02.ogg"
+dest_files=["res://.godot/imported/Sketchbook 2024-02-14_L02.ogg-5ef554679d6a204baa41e5eec5c97a2a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

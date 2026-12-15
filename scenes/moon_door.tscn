@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://cc7o5smp5swjk"]
+
+[ext_resource type="Texture2D" uid="uid://bmbuxjclfmkqt" path="res://assets/sprites/vieux/exterior.png" id="1_fh7lt"]
+[ext_resource type="FontFile" uid="uid://gjcrj08hdj1y" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_jhrum"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1l15y"]
+
+[node name="MoonDoor" type="Area2D" unique_id=1637428873]
+collision_layer = 0
+collision_mask = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=380686318]
+position = Vector2(4, 4)
+texture = ExtResource("1_fh7lt")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=386170138]
+position = Vector2(-1, 23)
+shape = SubResource("RectangleShape2D_1l15y")
+
+[node name="InteractPrompt" type="Label" parent="." unique_id=688520011]
+offset_left = -8.0
+offset_top = 8.0
+offset_right = 64.0
+offset_bottom = 31.0
+scale = Vector2(0.2, 0.2)
+theme_override_fonts/font = ExtResource("2_jhrum")
+theme_override_font_sizes/font_size = 16
+text = "[E/△]"
+horizontal_alignment = 1

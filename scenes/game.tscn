@@ -1,0 +1,1045 @@
+[gd_scene format=4 uid="uid://bwux57yyttwk8"]
+
+[ext_resource type="PackedScene" uid="uid://bwkcaft4g3813" path="res://scenes/player.tscn" id="1_uwrxv"]
+[ext_resource type="Script" uid="uid://bvpaak42jpfqf" path="res://scripts/secret_cover.gd" id="2_ssvqc"]
+[ext_resource type="Texture2D" uid="uid://ums47fpynbhu" path="res://assets/sprites/world_tileset.png" id="2_yqjtg"]
+[ext_resource type="PackedScene" uid="uid://dvi34x116ca8j" path="res://scenes/platform.tscn" id="3_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://ik7j8v173b7v" path="res://scenes/coin.tscn" id="4_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://ca67m0ergn2u7" path="res://scenes/killzone.tscn" id="5_iywne"]
+[ext_resource type="PackedScene" uid="uid://cynrkxqst8tco" path="res://scenes/slime.tscn" id="6_p57ef"]
+[ext_resource type="PackedScene" uid="uid://xq3hn23m5uw2" path="res://scenes/mini_platform.tscn" id="8_vtaks"]
+[ext_resource type="PackedScene" uid="uid://upkc5hqe4aa7" path="res://scenes/pause_menuv_2.tscn" id="12_dinhu"]
+[ext_resource type="PackedScene" uid="uid://dxl103y1ho3u" path="res://scenes/shop.tscn" id="13_kvuet"]
+[ext_resource type="Texture2D" uid="uid://bmbuxjclfmkqt" path="res://assets/sprites/vieux/exterior.png" id="13_trtic"]
+[ext_resource type="Script" uid="uid://dxjmms7v702jm" path="res://scripts/porte.gd" id="14_ir15t"]
+[ext_resource type="PackedScene" uid="uid://daldbmamxhow5" path="res://scenes/checkpoint.tscn" id="14_trtic"]
+[ext_resource type="PackedScene" uid="uid://emwumistvtxy" path="res://scenes/bait_spikes.tscn" id="16_ca42v"]
+[ext_resource type="PackedScene" uid="uid://bs236x3hxkvo6" path="res://scenes/fixed_spikes.tscn" id="17_rysoc"]
+[ext_resource type="PackedScene" uid="uid://bmxosy2epeo6a" path="res://scenes/crumble_tile.tscn" id="17_ssvqc"]
+[ext_resource type="Script" uid="uid://dqxin7f2426x7" path="res://scripts/cave_entrance.gd" id="20_37s47"]
+[ext_resource type="Script" uid="uid://chgckxvv7kt8x" path="res://scripts/canvas_layer_2.gd" id="22_bhx41"]
+[ext_resource type="FontFile" uid="uid://gjcrj08hdj1y" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="22_bt5mj"]
+[ext_resource type="Script" uid="uid://cp22eu7ia7dyb" path="res://background_layer_data.gd" id="23_qnb83"]
+[ext_resource type="Texture2D" uid="uid://62lcsy0jnjh7" path="res://assets/background/nature_4/1.png" id="24_qnb83"]
+[ext_resource type="Texture2D" uid="uid://db1dfaxh8obik" path="res://assets/background/nature_4/2.png" id="25_sww3w"]
+[ext_resource type="Texture2D" uid="uid://wx3k2m7k3hbn" path="res://assets/background/nature_4/3.png" id="26_suyxu"]
+[ext_resource type="PackedScene" uid="uid://b8whjoib606aj" path="res://scenes/stalactite.tscn" id="27_qnb83"]
+[ext_resource type="Texture2D" uid="uid://cghkul6dot85v" path="res://assets/background/nature_4/4.png" id="27_sgl2t"]
+[ext_resource type="PackedScene" uid="uid://dcq48u8fcsemn" path="res://scenes/secret_page.tscn" id="28_sgl2t"]
+[ext_resource type="Texture2D" uid="uid://bjuli7b1fw1mv" path="res://assets/grotte/Sprite-0001.png" id="28_suyxu"]
+[ext_resource type="Texture2D" uid="uid://8co0vx8f673a" path="res://assets/sprites/traps/Sprite-0003.png" id="28_sww3w"]
+[ext_resource type="Script" uid="uid://dq1venic73ml6" path="res://scene_music.gd" id="29_sgl2t"]
+[ext_resource type="AudioStream" uid="uid://b6gav0j8sdn0p" path="res://assets/music/game/Week 10 - Mischief MELODY.ogg" id="30_sgl2t"]
+[ext_resource type="AudioStream" uid="uid://o4ymia7jpm7w" path="res://assets/music/Sketchbook 2024-05-29.ogg" id="31_v2yb1"]
+[ext_resource type="Script" uid="uid://bv17w5blu20ip" path="res://secret_music_zone.gd" id="31_wljb1"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_264po"]
+texture = ExtResource("2_yqjtg")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+3:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+6:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_1kice"]
+sources/0 = SubResource("TileSetAtlasSource_264po")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1kice"]
+texture = ExtResource("2_yqjtg")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -5.9900074, 8, -5.9900074, 8, 0.91372967, -8, 0.91372967)
+11:0/0 = 0
+11:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6.4749136, 8, -8, 8, -1.2590103, -8, 0.17985916)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -6.497635, 8, 0.5076275, -8, -1.4213572, -8, -1.3198318)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -5.9900074, 8, -5.9900074, 8, 0.91372967, -8, 0.91372967)
+11:1/0 = 0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6.4749136, 8, -8, 8, -1.2590103, -8, 0.17985916)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:2/0 = 0
+9:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -6.497635, 8, 0.5076275, -8, -1.4213572, -8, -1.3198318)
+10:2/0 = 0
+10:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -5.9900074, 8, -5.9900074, 8, 0.91372967, -8, 0.91372967)
+11:2/0 = 0
+11:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6.4749136, 8, -8, 8, -1.2590103, -8, 0.17985916)
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:3/0 = 0
+9:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:4/0 = 0
+9:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+1:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+3:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+6:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+2:4/size_in_atlas = Vector2i(3, 3)
+2:4/0 = 0
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:0/0 = 0
+12:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:0/0 = 0
+13:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:1/0 = 0
+13:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:1/0 = 0
+12:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_lbhrr"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_1kice")
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_p57ef"]
+
+[sub_resource type="Animation" id="Animation_rysoc"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(655, 554)]
+}
+
+[sub_resource type="Animation" id="Animation_1kice"]
+resource_name = "new_animation"
+length = 1.5
+loop_mode = 2
+step = 0.1983
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(655, 554), Vector2(822, 554)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5newe"]
+_data = {
+&"RESET": SubResource("Animation_rysoc"),
+&"new_animation": SubResource("Animation_1kice")
+}
+
+[sub_resource type="Animation" id="Animation_sww3w"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1973, 694)]
+}
+
+[sub_resource type="Animation" id="Animation_suyxu"]
+resource_name = "new_animation"
+length = 1.5
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1973, 694), Vector2(1973, 510)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_sgl2t"]
+_data = {
+&"RESET": SubResource("Animation_sww3w"),
+&"new_animation": SubResource("Animation_suyxu")
+}
+
+[sub_resource type="Animation" id="Animation_qnb83"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2517, 485)]
+}
+
+[sub_resource type="Animation" id="Animation_sgl2t"]
+resource_name = "new_animation"
+length = 1.5
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(2517, 485), Vector2(2517, 378)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qouja"]
+_data = {
+&"RESET": SubResource("Animation_qnb83"),
+&"new_animation": SubResource("Animation_sgl2t")
+}
+
+[sub_resource type="Animation" id="Animation_wljb1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2677, 374)]
+}
+
+[sub_resource type="Animation" id="Animation_v2yb1"]
+resource_name = "new_animation"
+length = 1.5
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(2677, 374), Vector2(2551, 374)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_js0lu"]
+_data = {
+&"RESET": SubResource("Animation_wljb1"),
+&"new_animation": SubResource("Animation_v2yb1")
+}
+
+[sub_resource type="Animation" id="Animation_bt5mj"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(910, 458)]
+}
+
+[sub_resource type="Animation" id="Animation_e1j6l"]
+resource_name = "new_animation"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(910, 491.79), Vector2(910, 386.42)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_pl11u"]
+_data = {
+&"RESET": SubResource("Animation_bt5mj"),
+&"new_animation": SubResource("Animation_e1j6l")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ca42v"]
+size = Vector2(12, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1kice"]
+size = Vector2(36, 54)
+
+[sub_resource type="Resource" id="Resource_qouja"]
+script = ExtResource("23_qnb83")
+texture = ExtResource("24_qnb83")
+metadata/_custom_type_script = "uid://cp22eu7ia7dyb"
+
+[sub_resource type="Resource" id="Resource_wljb1"]
+script = ExtResource("23_qnb83")
+texture = ExtResource("25_sww3w")
+metadata/_custom_type_script = "uid://cp22eu7ia7dyb"
+
+[sub_resource type="Resource" id="Resource_v2yb1"]
+script = ExtResource("23_qnb83")
+texture = ExtResource("26_suyxu")
+metadata/_custom_type_script = "uid://cp22eu7ia7dyb"
+
+[sub_resource type="Resource" id="Resource_js0lu"]
+script = ExtResource("23_qnb83")
+texture = ExtResource("27_sgl2t")
+metadata/_custom_type_script = "uid://cp22eu7ia7dyb"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gxtfn"]
+size = Vector2(202, 128.00003)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_js0lu"]
+size = Vector2(145, 64)
+
+[node name="Game" type="Node2D" unique_id=309934481]
+position = Vector2(66, 294)
+
+[node name="SecretCover" type="TileMapLayer" parent="." unique_id=785703841]
+z_index = 1
+position = Vector2(323.96, 281.855)
+tile_map_data = PackedByteArray("AAApAP3/AAAAAAEAAAApAP7/AAAAAAEAAAApAP//AAAAAAEAAAApAAAAAAAAAAEAAAApAAEAAAAAAAEAAAApAAIAAAAAAAEAAAApAAMAAAAAAAEAAAApAAQAAAAAAAEAAAApAAUAAAAAAAEAAAApAAYAAAAAAAEAAAAqAP3/AAAAAAEAAAAqAP7/AAAAAAEAAAAqAP//AAAAAAEAAAAqAAAAAAAAAAEAAAAqAAEAAAAAAAEAAAAqAAIAAAAAAAEAAAAqAAMAAAAAAAEAAAAqAAQAAAAAAAEAAAAqAAUAAAAAAAEAAAAqAAYAAAAAAAEAAAArAP3/AAAAAAEAAAArAP7/AAAAAAEAAAArAP//AAAAAAEAAAArAAAAAAAAAAEAAAArAAEAAAAAAAEAAAArAAIAAAAAAAEAAAArAAMAAAAAAAEAAAArAAQAAAAAAAEAAAArAAUAAAAAAAEAAAArAAYAAAAAAAEAAAAsAP3/AAAAAAEAAAAsAP7/AAAAAAEAAAAsAP//AAAAAAEAAAAsAAAAAAAAAAEAAAAsAAEAAAAAAAEAAAAsAAIAAAAAAAEAAAAsAAMAAAAAAAEAAAAsAAQAAAAAAAEAAAAsAAUAAAAAAAEAAAAsAAYAAAAAAAEAAAAtAP3/AAAAAAEAAAAtAP7/AAAAAAEAAAAtAP//AAAAAAEAAAAtAAAAAAAAAAEAAAAtAAEAAAAAAAEAAAAtAAIAAAAAAAEAAAAtAAMAAAAAAAEAAAAtAAQAAAAAAAEAAAAtAAUAAAAAAAEAAAAtAAYAAAAAAAEAAAAuAP3/AAAAAAEAAAAuAP7/AAAAAAEAAAAuAP//AAAAAAEAAAAuAAAAAAAAAAEAAAAuAAEAAAAAAAEAAAAuAAIAAAAAAAEAAAAuAAMAAAAAAAEAAAAuAAQAAAAAAAEAAAAuAAUAAAAAAAEAAAAuAAYAAAAAAAEAAAAvAP3/AAAAAAEAAAAvAP7/AAAAAAEAAAAvAP//AAAAAAEAAAAvAAAAAAAAAAEAAAAvAAEAAAAAAAEAAAAvAAIAAAAAAAEAAAAvAAMAAAAAAAEAAAAvAAQAAAAAAAEAAAAvAAUAAAAAAAEAAAAvAAYAAAAAAAEAAAAwAP3/AAAAAAEAAAAxAP3/AAAAAAEAAAAyAP3/AAAAAAEAAAAwAP7/AAAAAAEAAAAxAP7/AAAAAAEAAAAyAP7/AAAAAAEAAAAwAP//AAAAAAEAAAAwAAAAAAAAAAEAAAAwAAEAAAAAAAEAAAAxAAEAAAAAAAEAAAAxAAIAAAAAAAEAAAAxAAMAAAAAAAEAAAAxAAQAAAAAAAEAAAAyAAQAAAAAAAEAAAAyAAUAAAAAAAEAAAAwAAIAAAAAAAEAAAAwAAMAAAAAAAEAAAAwAAQAAAAAAAEAAAAwAAUAAAAAAAEAAAAwAAYAAAAAAAEAAAAxAP//AAAAAAEAAAAxAAAAAAAAAAEAAAAxAAUAAAAAAAEAAAAxAAYAAAAAAAEAAAAyAP//AAAAAAEAAAAyAAAAAAAAAAEAAAAyAAEAAAAAAAEAAAAyAAIAAAAAAAEAAAAyAAMAAAAAAAEAAAAyAAYAAAAAAAEAAAApAAcAAAAAAAEAAAApAAgAAAAAAAEAAAApAAkAAAAAAAEAAAApAAoAAAAAAAEAAAAqAAcAAAAAAAEAAAAqAAgAAAAAAAEAAAAqAAkAAAAAAAEAAAAqAAoAAAAAAAEAAAArAAcAAAAAAAEAAAArAAgAAAAAAAEAAAArAAkAAAAAAAEAAAArAAoAAAAAAAEAAAAsAAcAAAAAAAEAAAAsAAgAAAAAAAEAAAAsAAkAAAAAAAEAAAAsAAoAAAAAAAEAAAAtAAcAAAAAAAEAAAAtAAgAAAAAAAEAAAAtAAkAAAAAAAEAAAAtAAoAAAAAAAEAAAAuAAcAAAAAAAEAAAAuAAgAAAAAAAEAAAAuAAkAAAAAAAEAAAAuAAoAAAAAAAEAAAAvAAcAAAAAAAEAAAAvAAgAAAAAAAEAAAAvAAkAAAAAAAEAAAAvAAoAAAAAAAEAAAAwAAcAAAAAAAEAAAAwAAgAAAAAAAEAAAAwAAkAAAAAAAEAAAAwAAoAAAAAAAEAAAAxAAcAAAAAAAEAAAAxAAgAAAAAAAEAAAAxAAkAAAAAAAEAAAAxAAoAAAAAAAEAAAAyAAcAAAAAAAEAAAAyAAgAAAAAAAEAAAAyAAkAAAAAAAEAAAAyAAoAAAAAAAEAAAAzAAEAAAAAAAEAAAAzAAIAAAAAAAEAAAAzAAMAAAAAAAEAAAAzAAQAAAAAAAEAAAAzAAUAAAAAAAEAAAAzAAYAAAAAAAEAAAAzAAcAAAAAAAEAAAAzAAgAAAAAAAEAAAAzAAkAAAAAAAEAAAAzAAoAAAAAAAEAAAA0AAEAAAAAAAEAAAA0AAIAAAAAAAEAAAA0AAMAAAAAAAEAAAA0AAQAAAAAAAEAAAA0AAUAAAAAAAEAAAA0AAYAAAAAAAEAAAA0AAcAAAAAAAEAAAA0AAgAAAAAAAEAAAA0AAkAAAAAAAEAAAA0AAoAAAAAAAEAAAA1AAEAAAAAAAEAAAA1AAIAAAAAAAEAAAA1AAMAAAAAAAEAAAA1AAQAAAAAAAEAAAA1AAUAAAAAAAEAAAA1AAYAAAAAAAEAAAA1AAcAAAAAAAEAAAA1AAgAAAAAAAEAAAA1AAkAAAAAAAEAAAA1AAoAAAAAAAEAAAA2AAEAAAAAAAEAAAA2AAIAAAAAAAEAAAA2AAMAAAAAAAEAAAA2AAQAAAAAAAEAAAA2AAUAAAAAAAEAAAA2AAYAAAAAAAEAAAA2AAcAAAAAAAEAAAA2AAgAAAAAAAEAAAA2AAkAAAAAAAEAAAA2AAoAAAAAAAEAAAA3AAEAAAAAAAEAAAA3AAIAAAAAAAEAAAA3AAMAAAAAAAEAAAA3AAQAAAAAAAEAAAA3AAUAAAAAAAEAAAA3AAYAAAAAAAEAAAA3AAcAAAAAAAEAAAA3AAgAAAAAAAEAAAA3AAkAAAAAAAEAAAA3AAoAAAAAAAEAAAA4AAEAAAAAAAEAAAA4AAIAAAAAAAEAAAA4AAMAAAAAAAEAAAA4AAQAAAAAAAEAAAA4AAUAAAAAAAEAAAA4AAYAAAAAAAEAAAA4AAcAAAAAAAEAAAA4AAgAAAAAAAEAAAA4AAkAAAAAAAEAAAA4AAoAAAAAAAEAAAA5AAIAAAAAAAEAAAA5AAMAAAAAAAEAAAA5AAQAAAAAAAEAAAA5AAUAAAAAAAEAAAA5AAYAAAAAAAEAAAA5AAcAAAAAAAEAAAA5AAgAAAAAAAEAAAA5AAkAAAAAAAEAAAA5AAoAAAAAAAEAAAA6AAEAAAAAAAEAAAA6AAIAAAAAAAEAAAA6AAMAAAAAAAEAAAA6AAQAAAAAAAEAAAA6AAUAAAAAAAEAAAA6AAYAAAAAAAEAAAA6AAcAAAAAAAEAAAA6AAgAAAAAAAEAAAA6AAkAAAAAAAEAAAA6AAoAAAAAAAEAAAA7AAEAAAAAAAEAAAA7AAIAAAAAAAEAAAA7AAMAAAAAAAEAAAA7AAQAAAAAAAEAAAA7AAUAAAAAAAEAAAA7AAYAAAAAAAEAAAA7AAcAAAAAAAEAAAA7AAgAAAAAAAEAAAA7AAkAAAAAAAEAAAA7AAoAAAAAAAEAAAA8AAEAAAAAAAEAAAA8AAIAAAAAAAEAAAA8AAMAAAAAAAEAAAA8AAQAAAAAAAEAAAA8AAUAAAAAAAEAAAA8AAYAAAAAAAEAAAA8AAcAAAAAAAEAAAA8AAgAAAAAAAEAAAA8AAkAAAAAAAEAAAA8AAoAAAAAAAEAAAA9AAEAAAAAAAEAAAA9AAIAAAAAAAEAAAA9AAMAAAAAAAEAAAA9AAQAAAAAAAEAAAA9AAUAAAAAAAEAAAA9AAYAAAAAAAEAAAA9AAcAAAAAAAEAAAA9AAgAAAAAAAEAAAA9AAkAAAAAAAEAAAA9AAoAAAAAAAEAAAA5AAEAAAAAAAEAAAAzAP3/AAAAAAEAAAAzAP7/AAAAAAEAAAAzAP//AAAAAAEAAAAzAAAAAAAAAAEAAAA0AP3/AAAAAAEAAAA0AP7/AAAAAAEAAAA0AP//AAAAAAEAAAA0AAAAAAAAAAEAAAA1AP3/AAAAAAEAAAA1AP7/AAAAAAEAAAA1AP//AAAAAAEAAAA1AAAAAAAAAAEAAAA2AP3/AAAAAAEAAAA2AP7/AAAAAAEAAAA2AP//AAAAAAEAAAA2AAAAAAAAAAEAAAA3AP3/AAAAAAEAAAA3AP7/AAAAAAEAAAA3AP//AAAAAAEAAAA3AAAAAAAAAAEAAAA4AP3/AAAAAAEAAAA4AP7/AAAAAAEAAAA4AP//AAAAAAEAAAA4AAAAAAAAAAEAAAA5AP3/AAAAAAEAAAA5AP7/AAAAAAEAAAA5AP//AAAAAAEAAAA5AAAAAAAAAAEAAAA6AP3/AAAAAAEAAAA6AP7/AAAAAAEAAAA6AP//AAAAAAEAAAA6AAAAAAAAAAEAAAA7AP3/AAAAAAEAAAA7AP7/AAAAAAEAAAA7AP//AAAAAAEAAAA7AAAAAAAAAAEAAAA8AP3/AAAAAAEAAAA8AP7/AAAAAAEAAAA8AP//AAAAAAEAAAA8AAAAAAAAAAEAAAA9AP3/AAAAAAEAAAA9AP7/AAAAAAEAAAA9AP//AAAAAAEAAAA9AAAAAAAAAAEAAAA+AP3/AAAAAAEAAAA+AP7/AAAAAAEAAAA+AP//AAAAAAEAAAA+AAAAAAAAAAEAAAA/AP3/AAAAAAEAAAA/AP7/AAAAAAEAAAA/AP//AAAAAAEAAAA/AAAAAAAAAAEAAABAAP3/AAAAAAEAAABAAP7/AAAAAAEAAABAAP//AAAAAAEAAABAAAAAAAAAAAEAAAA+AAEAAAAAAAEAAAA+AAIAAAAAAAEAAAA+AAMAAAAAAAEAAAA+AAQAAAAAAAEAAAA+AAUAAAAAAAEAAAA/AAEAAAAAAAEAAAA/AAIAAAAAAAEAAAA/AAMAAAAAAAEAAAA/AAQAAAAAAAEAAAA/AAUAAAAAAAEAAABAAAEAAAAAAAEAAABAAAIAAAAAAAEAAABAAAMAAAAAAAEAAABAAAQAAAAAAAEAAABAAAUAAAAAAAEAAABBAAEAAAAAAAEAAABBAAIAAAAAAAEAAABBAAMAAAAAAAEAAABBAAQAAAAAAAEAAABBAAUAAAAAAAEAAABCAAEAAAAAAAEAAABCAAIAAAAAAAEAAABCAAMAAAAAAAEAAABCAAQAAAAAAAEAAABCAAUAAAAAAAEAAABDAAEAAAAAAAEAAABDAAIAAAAAAAEAAABDAAMAAAAAAAEAAABDAAQAAAAAAAEAAABDAAUAAAAAAAEAAABEAAEAAAAAAAEAAABEAAIAAAAAAAEAAABEAAMAAAAAAAEAAABEAAQAAAAAAAEAAABEAAUAAAAAAAEAAABFAAEAAAAAAAEAAABFAAIAAAAAAAEAAABFAAMAAAAAAAEAAABFAAQAAAAAAAEAAABFAAUAAAAAAAEAAABGAAEAAAAAAAEAAABGAAIAAAAAAAEAAABGAAMAAAAAAAEAAABGAAQAAAAAAAEAAABGAAUAAAAAAAEAAABHAAEAAAAAAAEAAABHAAIAAAAAAAEAAABHAAMAAAAAAAEAAABHAAQAAAAAAAEAAABHAAUAAAAAAAEAAABIAAEAAAAAAAEAAABIAAIAAAAAAAEAAABIAAMAAAAAAAEAAABIAAQAAAAAAAEAAABIAAUAAAAAAAEAAABJAAEAAAAAAAEAAABJAAIAAAAAAAEAAABJAAMAAAAAAAEAAABJAAQAAAAAAAEAAABJAAUAAAAAAAEAAABKAAEAAAAAAAEAAABKAAIAAAAAAAEAAABKAAMAAAAAAAEAAABKAAQAAAAAAAEAAABKAAUAAAAAAAEAAABLAAEAAAAAAAEAAABLAAIAAAAAAAEAAABLAAMAAAAAAAEAAABLAAQAAAAAAAEAAABLAAUAAAAAAAEAAABMAAEAAAAAAAEAAABMAAIAAAAAAAEAAABMAAMAAAAAAAEAAABMAAQAAAAAAAEAAABMAAUAAAAAAAEAAABNAAEAAAAAAAEAAABNAAIAAAAAAAEAAABNAAMAAAAAAAEAAABNAAQAAAAAAAEAAABNAAUAAAAAAAEAAABOAAEAAAAAAAEAAABOAAIAAAAAAAEAAABOAAMAAAAAAAEAAABOAAQAAAAAAAEAAABOAAUAAAAAAAEAAABPAAEAAAAAAAEAAABPAAIAAAAAAAEAAABPAAMAAAAAAAEAAABPAAQAAAAAAAEAAABPAAUAAAAAAAEAAABQAAEAAAAAAAEAAABQAAIAAAAAAAEAAABQAAMAAAAAAAEAAABQAAQAAAAAAAEAAABQAAUAAAAAAAEAAABRAAEAAAAAAAEAAABRAAIAAAAAAAEAAABRAAMAAAAAAAEAAABRAAQAAAAAAAEAAABRAAUAAAAAAAEAAABSAAEAAAAAAAEAAABSAAIAAAAAAAEAAABSAAMAAAAAAAEAAABSAAQAAAAAAAEAAABSAAUAAAAAAAEAAABTAAEAAAAAAAEAAABTAAIAAAAAAAEAAABTAAMAAAAAAAEAAABTAAQAAAAAAAEAAABTAAUAAAAAAAEAAABUAAEAAAAAAAEAAABUAAIAAAAAAAEAAABUAAMAAAAAAAEAAABUAAQAAAAAAAEAAABUAAUAAAAAAAEAAABVAAEAAAAAAAEAAABVAAIAAAAAAAEAAABVAAMAAAAAAAEAAABVAAQAAAAAAAEAAABVAAUAAAAAAAEAAABWAAEAAAAAAAEAAABWAAIAAAAAAAEAAABWAAMAAAAAAAEAAABWAAQAAAAAAAEAAABWAAUAAAAAAAEAAAA+AAkAAAAAAAEAAAA+AAoAAAAAAAEAAAA/AAkAAAAAAAEAAAA/AAoAAAAAAAEAAABAAAkAAAAAAAEAAABAAAoAAAAAAAEAAABBAAkAAAAAAAEAAABBAAoAAAAAAAEAAABCAAkAAAAAAAEAAABCAAoAAAAAAAEAAABDAAkAAAAAAAEAAABDAAoAAAAAAAEAAABEAAkAAAAAAAEAAABEAAoAAAAAAAEAAABFAAkAAAAAAAEAAABFAAoAAAAAAAEAAABGAAkAAAAAAAEAAABGAAoAAAAAAAEAAABHAAkAAAAAAAEAAABHAAoAAAAAAAEAAABIAAkAAAAAAAEAAABIAAoAAAAAAAEAAABJAAkAAAAAAAEAAABJAAoAAAAAAAEAAABKAAkAAAAAAAEAAABKAAoAAAAAAAEAAABLAAkAAAAAAAEAAABLAAoAAAAAAAEAAABMAAkAAAAAAAEAAABMAAoAAAAAAAEAAABNAAkAAAAAAAEAAABNAAoAAAAAAAEAAABOAAkAAAAAAAEAAABOAAoAAAAAAAEAAABPAAkAAAAAAAEAAABPAAoAAAAAAAEAAABQAAkAAAAAAAEAAABQAAoAAAAAAAEAAABRAAkAAAAAAAEAAABRAAoAAAAAAAEAAABSAAkAAAAAAAEAAABSAAoAAAAAAAEAAABTAAkAAAAAAAEAAABTAAoAAAAAAAEAAABUAAkAAAAAAAEAAABUAAoAAAAAAAEAAABVAAkAAAAAAAEAAABVAAoAAAAAAAEAAABWAAkAAAAAAAEAAABWAAoAAAAAAAEAAABXAAkAAAAAAAEAAABXAAoAAAAAAAEAAABYAAkAAAAAAAEAAABYAAoAAAAAAAEAAABZAAkAAAAAAAEAAABZAAoAAAAAAAEAAABaAAkAAAAAAAEAAABaAAoAAAAAAAEAAABbAAkAAAAAAAEAAABbAAoAAAAAAAEAAABcAAkAAAAAAAEAAABcAAoAAAAAAAEAAABdAAkAAAAAAAEAAABdAAoAAAAAAAEAAABeAAkAAAAAAAEAAABeAAoAAAAAAAEAAABJAAgAAAAAAAEAAABKAAgAAAAAAAEAAABLAAgAAAAAAAEAAABMAAgAAAAAAAEAAABNAAgAAAAAAAEAAABOAAgAAAAAAAEAAABPAAgAAAAAAAEAAABQAAgAAAAAAAEAAABRAAgAAAAAAAEAAABSAAgAAAAAAAEAAABTAAgAAAAAAAEAAABUAAgAAAAAAAEAAABVAAgAAAAAAAEAAABWAAgAAAAAAAEAAABXAAgAAAAAAAEAAABYAAgAAAAAAAEAAABZAAgAAAAAAAEAAABaAAgAAAAAAAEAAABbAAgAAAAAAAEAAABcAAgAAAAAAAEAAABdAAgAAAAAAAEAAABeAAgAAAAAAAEAAABXAAEAAAAAAAEAAABXAAIAAAAAAAEAAABXAAMAAAAAAAEAAABXAAQAAAAAAAEAAABYAAEAAAAAAAEAAABYAAIAAAAAAAEAAABYAAMAAAAAAAEAAABYAAQAAAAAAAEAAABZAAEAAAAAAAEAAABZAAIAAAAAAAEAAABZAAMAAAAAAAEAAABZAAQAAAAAAAEAAABaAAEAAAAAAAEAAABaAAIAAAAAAAEAAABaAAMAAAAAAAEAAABaAAQAAAAAAAEAAABbAAEAAAAAAAEAAABbAAIAAAAAAAEAAABbAAMAAAAAAAEAAABbAAQAAAAAAAEAAABcAAEAAAAAAAEAAABcAAIAAAAAAAEAAABcAAMAAAAAAAEAAABcAAQAAAAAAAEAAABdAAEAAAAAAAEAAABdAAIAAAAAAAEAAABdAAMAAAAAAAEAAABdAAQAAAAAAAEAAABeAAEAAAAAAAEAAABeAAIAAAAAAAEAAABeAAMAAAAAAAEAAABeAAQAAAAAAAEAAABAAAYAAAAAAAEAAABAAAcAAAAAAAEAAABAAAgAAAAAAAEAAABBAAYAAAAAAAEAAABBAAcAAAAAAAEAAABBAAgAAAAAAAEAAABCAAYAAAAAAAEAAABCAAcAAAAAAAEAAABCAAgAAAAAAAEAAABDAAYAAAAAAAEAAABDAAcAAAAAAAEAAABDAAgAAAAAAAEAAABEAAYAAAAAAAEAAABEAAcAAAAAAAEAAABEAAgAAAAAAAEAAABFAAYAAAAAAAEAAABFAAcAAAAAAAEAAABFAAgAAAAAAAEAAABGAAYAAAAAAAEAAABGAAcAAAAAAAEAAABGAAgAAAAAAAEAAABHAAYAAAAAAAEAAABHAAcAAAAAAAEAAABHAAgAAAAAAAEAAABIAAYAAAAAAAEAAABIAAcAAAAAAAEAAABIAAgAAAAAAAEAAABJAAYAAAAAAAEAAABJAAcAAAAAAAEAAABKAAYAAAAAAAEAAABKAAcAAAAAAAEAAABLAAYAAAAAAAEAAABLAAcAAAAAAAEAAABMAAYAAAAAAAEAAABMAAcAAAAAAAEAAABNAAYAAAAAAAEAAABNAAcAAAAAAAEAAABOAAYAAAAAAAEAAABOAAcAAAAAAAEAAABPAAYAAAAAAAEAAABPAAcAAAAAAAEAAABQAAYAAAAAAAEAAABQAAcAAAAAAAEAAABRAAYAAAAAAAEAAABRAAcAAAAAAAEAAABSAAYAAAAAAAEAAABSAAcAAAAAAAEAAABTAAYAAAAAAAEAAABTAAcAAAAAAAEAAABUAAYAAAAAAAEAAABUAAcAAAAAAAEAAABVAAYAAAAAAAEAAABVAAcAAAAAAAEAAABWAAYAAAAAAAEAAABWAAcAAAAAAAEAAABXAAUAAAAAAAEAAABXAAYAAAAAAAEAAABXAAcAAAAAAAEAAABYAAUAAAAAAAEAAABYAAYAAAAAAAEAAABYAAcAAAAAAAEAAABZAAUAAAAAAAEAAABZAAYAAAAAAAEAAABZAAcAAAAAAAEAAABaAAUAAAAAAAEAAABaAAYAAAAAAAEAAABaAAcAAAAAAAEAAABbAAUAAAAAAAEAAABbAAYAAAAAAAEAAABbAAcAAAAAAAEAAABcAAUAAAAAAAEAAABcAAYAAAAAAAEAAABcAAcAAAAAAAEAAABdAAUAAAAAAAEAAABdAAYAAAAAAAEAAABdAAcAAAAAAAEAAAA+AAYAAAAAAAEAAAA+AAcAAAAAAAEAAAA+AAgAAAAAAAEAAAA/AAYAAAAAAAEAAAA/AAcAAAAAAAEAAAA/AAgAAAAAAAEAAABeAAUAAAAAAAEAAABeAAYAAAAAAAEAAABeAAcAAAAAAAEAAAA=")
+tile_set = SubResource("TileSet_1kice")
+collision_enabled = false
+script = ExtResource("2_ssvqc")
+reveal_on_crumble = true
+
+[node name="SecretCover2" type="TileMapLayer" parent="." unique_id=2041886738]
+z_index = 1
+position = Vector2(323.96, 281.855)
+tile_map_data = PackedByteArray("AADj//v/AAAAAAEAAADj//z/AAAAAAEAAADj//3/AAAAAAEAAADj//7/AAAAAAEAAADk//v/AAAAAAEAAADk//z/AAAAAAEAAADk//3/AAAAAAEAAADk//7/AAAAAAEAAADl//v/AAAAAAEAAADl//z/AAAAAAEAAADl//3/AAAAAAEAAADl//7/AAAAAAEAAADm//v/AAAAAAEAAADm//z/AAAAAAEAAADm//3/AAAAAAEAAADm//7/AAAAAAEAAADn//v/AAAAAAEAAADn//z/AAAAAAEAAADn//3/AAAAAAEAAADn//7/AAAAAAEAAADo//v/AAAAAAEAAADo//z/AAAAAAEAAADo//3/AAAAAAEAAADo//7/AAAAAAEAAADp//v/AAAAAAEAAADp//z/AAAAAAEAAADp//3/AAAAAAEAAADp//7/AAAAAAEAAADq//v/AAAAAAEAAADq//z/AAAAAAEAAADq//3/AAAAAAEAAADq//7/AAAAAAEAAADr//v/AAAAAAEAAADr//z/AAAAAAEAAADr//3/AAAAAAEAAADr//7/AAAAAAEAAADs//z/AAABAAEAAADs//3/AAABAAEAAADs//7/AAABAAEAAADs//v/AAAAAAEAAADh//r/AAAAAAEAAADi//r/AAAAAAEAAADj//r/AAAAAAEAAADk//r/AAAAAAEAAADl//r/AAAAAAEAAADm//r/AAAAAAEAAADn//r/AAAAAAEAAADo//r/AAAAAAEAAADp//r/AAAAAAEAAADq//r/AAAAAAEAAADr//r/AAAAAAEAAADs//r/AAAAAAEAAADg//r/AAAAAAEAAADg//v/AAAAAAEAAADg//z/AAAAAAEAAADg//3/AAAAAAEAAADg//7/AAAAAAEAAADh//v/AAAAAAEAAADh//z/AAAAAAEAAADh//3/AAAAAAEAAADh//7/AAAAAAEAAADi//v/AAAAAAEAAADi//z/AAAAAAEAAADi//3/AAAAAAEAAADi//7/AAAAAAEAAAA=")
+tile_set = SubResource("TileSet_1kice")
+collision_enabled = false
+script = ExtResource("2_ssvqc")
+hide_again_on_exit = true
+
+[node name="TileMap" type="TileMap" parent="." unique_id=744006837]
+position = Vector2(323.96, 281.855)
+tile_set = SubResource("TileSet_lbhrr")
+format = 2
+layer_0/name = "Mid"
+layer_0/tile_data = PackedInt32Array(327677, 0, 0, 393213, 0, 1, 458749, 0, 1, 524285, 0, 1, 589821, 65536, 0, 655357, 0, 1, 327678, 0, 0, 393214, 0, 1, 458750, 0, 1, 524286, 0, 1, 589822, 0, 1, 655358, 0, 1, 262145, 0, 0, 327681, 0, 1, 262146, 0, 0, 327682, 0, 1, 262147, 0, 0, 327683, 0, 1, 262148, 0, 0, 327684, 0, 1, 262152, 0, 0, 327688, 0, 1, 262153, 0, 0, 327689, 0, 1, 262154, 0, 0, 327690, 0, 1, 262158, 0, 0, 327694, 0, 1, 262159, 0, 0, 327695, 0, 1, 262160, 0, 0, 327696, 0, 1, 262161, 0, 0, 327697, 0, 1, 262162, 0, 0, 327698, 65536, 1, 327676, 0, 0, 327675, 0, 0, 327674, 0, 0, 327673, 0, 0, 327672, 0, 0, 327671, 0, 0, 327670, 0, 0, 327669, 0, 0, 327668, 0, 0, 327667, 0, 0, 327666, 0, 0, 327665, 0, 0, 327664, 0, 0, 327663, 0, 0, 327662, 0, 0, 393198, 0, 1, 458734, 0, 1, 524270, 0, 1, 589806, 0, 1, 655342, 0, 1, 393199, 0, 1, 458735, 65536, 1, 524271, 0, 1, 589807, 0, 1, 655343, 0, 1, 393200, 0, 1, 458736, 0, 1, 524272, 0, 1, 589808, 0, 1, 655344, 0, 1, 393201, 0, 1, 458737, 0, 1, 524273, 0, 1, 589809, 0, 1, 655345, 0, 1, 393202, 0, 1, 458738, 0, 1, 524274, 0, 1, 589810, 0, 1, 655346, 0, 1, 393203, 65536, 1, 458739, 0, 1, 524275, 0, 1, 589811, 65536, 1, 655347, 0, 1, 393204, 0, 1, 458740, 0, 1, 524276, 0, 1, 589812, 0, 1, 655348, 0, 1, 393205, 0, 1, 458741, 0, 1, 524277, 0, 1, 589813, 0, 1, 655349, 0, 1, 393206, 0, 1, 458742, 0, 1, 524278, 0, 1, 589814, 65536, 0, 655350, 0, 1, 393207, 0, 1, 458743, 0, 1, 524279, 0, 1, 589815, 0, 1, 655351, 0, 1, 393208, 0, 1, 458744, 0, 1, 524280, 0, 1, 589816, 0, 1, 655352, 0, 1, 393209, 0, 1, 458745, 0, 1, 524281, 0, 1, 589817, 0, 1, 655353, 0, 1, 393210, 65536, 1, 458746, 0, 1, 524282, 0, 1, 589818, 0, 1, 655354, 65536, 1, 393211, 0, 1, 458747, 0, 1, 524283, 0, 1, 589819, 0, 1, 655355, 0, 1, 393212, 0, 1, 458748, 0, 1, 524284, 0, 1, 589820, 0, 1, 655356, 0, 1, 720894, 0, 1, 720895, 0, 1, 655360, 0, 1, 655361, 0, 1, 655362, 0, 1, 655363, 0, 1, 655364, 0, 1, 655365, 0, 1, 655366, 0, 1, 655367, 0, 1, 655368, 0, 1, 655369, 0, 1, 655370, 0, 1, 655371, 0, 1, 655372, 0, 1, 655373, 0, 1, 655374, 0, 1, 655375, 0, 1, 655376, 0, 1, 655377, 0, 1, 655378, 0, 1, 393184, 0, 1, 458720, 0, 1, 524256, 0, 1, 589792, 0, 1, 655328, 0, 1, 393185, 0, 1, 458721, 0, 1, 524257, 0, 1, 589793, 0, 1, 655329, 0, 1, 393186, 0, 1, 458722, 0, 1, 524258, 0, 1, 589794, 0, 1, 655330, 0, 1, 393187, 0, 1, 458723, 0, 1, 524259, 0, 1, 589795, 0, 1, 655331, 0, 1, 393188, 0, 1, 458724, 0, 1, 524260, 0, 1, 589796, 0, 1, 655332, 0, 1, 393189, 0, 1, 458725, 0, 1, 524261, 0, 1, 589797, 0, 1, 655333, 0, 1, 393190, 0, 1, 458726, 0, 1, 524262, 0, 1, 589798, 0, 1, 655334, 0, 1, 393191, 0, 1, 458727, 0, 1, 524263, 0, 1, 589799, 0, 1, 655335, 0, 1, 393192, 0, 1, 458728, 0, 1, 524264, 0, 1, 589800, 0, 1, 655336, 0, 1, 393193, 0, 1, 458729, 0, 1, 524265, 0, 1, 589801, 0, 1, 655337, 0, 1, 393194, 0, 1, 458730, 0, 1, 524266, 0, 1, 589802, 0, 1, 655338, 0, 1, 393195, 0, 1, 458731, 0, 1, 524267, 0, 1, 589803, 0, 1, 655339, 0, 1, 393196, 0, 1, 458732, 0, 1, 524268, 0, 1, 589804, 0, 1, 655340, 0, 1, 393197, 0, 1, 458733, 0, 1, 524269, 0, 1, 589805, 0, 1, 655341, 0, 1, 327648, 0, 0, 327649, 0, 0, 327650, 0, 0, 327651, 0, 0, 327652, 0, 0, 327653, 0, 0, 327654, 0, 0, 327655, 0, 0, 327656, 0, 0, 327657, 0, 0, 327658, 0, 0, 327659, 0, 0, 327660, 0, 0, 327661, 0, 0, -20, 0, 1, 65516, 0, 1, -28, 0, 1, -27, 0, 1, -26, 0, 1, -25, 0, 1, -24, 0, 1, -23, 0, 1, -22, 0, 1, -21, 0, 1, -32, 0, 1, 65504, 0, 1, 131040, 0, 1, 196576, 0, 1, 262112, 0, 1, -31, 0, 1, 65505, 0, 1, 131041, 0, 1, 196577, 0, 1, 262113, 0, 1, -30, 0, 1, 65506, 0, 1, 131042, 0, 1, 196578, 0, 1, 262114, 0, 1, -29, 0, 1, 393215, 0, 1, 262144, 0, 0, 327680, 0, 1, 458751, 0, 1, 524287, 0, 1, 589823, 0, 1, 655359, 0, 1, 393216, 0, 1, 458752, 0, 1, 524288, 0, 1, 589824, 0, 1, 393217, 0, 1, 458753, 0, 1, 524289, 0, 1, 589825, 0, 1, 393218, 0, 1, 458754, 0, 1, 524290, 0, 1, 589826, 0, 1, 393219, 0, 1, 458755, 0, 1, 524291, 0, 1, 589827, 0, 1, 393220, 0, 1, 458756, 0, 1, 524292, 0, 1, 589828, 0, 1, 393221, 0, 1, 458757, 0, 1, 524293, 0, 1, 589829, 0, 1, 393222, 0, 1, 458758, 0, 1, 524294, 0, 1, 589830, 0, 1, 393223, 0, 1, 458759, 0, 1, 524295, 0, 1, 589831, 0, 1, 393224, 0, 1, 458760, 0, 1, 524296, 0, 1, 589832, 0, 1, 393225, 0, 1, 458761, 0, 1, 524297, 0, 1, 589833, 0, 1, 393226, 0, 1, 458762, 0, 1, 524298, 0, 1, 589834, 0, 1, 393227, 0, 1, 458763, 0, 1, 524299, 0, 1, 589835, 0, 1, 393228, 0, 1, 458764, 0, 1, 524300, 0, 1, 589836, 0, 1, 393229, 0, 1, 458765, 0, 1, 524301, 0, 1, 589837, 0, 1, 393230, 0, 1, 458766, 0, 1, 524302, 0, 1, 589838, 0, 1, 393231, 0, 1, 458767, 0, 1, 524303, 0, 1, 589839, 0, 1, 393232, 0, 1, 458768, 0, 1, 524304, 0, 1, 589840, 0, 1, 393233, 0, 1, 458769, 0, 1, 524305, 0, 1, 589841, 0, 1, 393234, 0, 1, 458770, 0, 1, 524306, 0, 1, 589842, 0, 1, 327679, 0, 0, 655388, 0, 1, 655400, 0, 1, 589852, 0, 1, 589853, 0, 1, 655389, 0, 1, 589854, 0, 1, 655390, 0, 1, 589855, 0, 1, 655391, 0, 1, 589856, 0, 1, 655392, 0, 1, 589857, 0, 1, 655393, 0, 1, 589858, 0, 1, 655394, 0, 1, 589859, 0, 1, 655395, 0, 1, 589860, 0, 1, 655396, 0, 1, 589861, 0, 1, 655397, 0, 1, 589862, 0, 1, 655398, 0, 1, 589863, 0, 1, 655399, 0, 1, 589864, 0, 1, -65508, 0, 1, 28, 0, 1, 65564, 0, 1, 131100, 0, 1, 196636, 0, 1, 262172, 0, 1, 327708, 0, 1, 393244, 0, 1, 458780, 0, 1, 524316, 0, 1, -65507, 0, 1, 29, 0, 1, 65565, 0, 1, 131101, 0, 1, 196637, 0, 1, 262173, 0, 1, 327709, 0, 1, 393245, 0, 1, 458781, 0, 1, 524317, 0, 1, -65506, 0, 1, 30, 0, 1, 65566, 0, 1, 131102, 0, 1, 196638, 0, 1, 262174, 0, 1, 327710, 0, 1, 393246, 0, 1, 458782, 0, 1, 524318, 0, 1, -65505, 0, 1, 31, 0, 1, 65567, 0, 1, 131103, 0, 1, 196639, 0, 1, 262175, 0, 1, 327711, 0, 1, 393247, 0, 1, 458783, 0, 1, 524319, 0, 1, -65504, 0, 1, 32, 0, 1, 65568, 0, 1, 131104, 0, 1, 196640, 0, 1, 262176, 0, 1, 327712, 0, 1, 393248, 0, 1, 458784, 0, 1, 524320, 0, 1, -65503, 0, 1, 33, 0, 1, 65569, 0, 1, 131105, 0, 1, 196641, 0, 1, 262177, 0, 1, 327713, 0, 1, 393249, 0, 1, 458785, 0, 1, 524321, 0, 1, -65502, 0, 1, 34, 0, 1, 65570, 0, 1, 131106, 0, 1, 196642, 0, 1, 262178, 0, 1, 327714, 0, 1, 393250, 0, 1, 458786, 0, 1, 524322, 0, 1, -65501, 0, 1, 35, 0, 1, 65571, 0, 1, 131107, 0, 1, 196643, 0, 1, 262179, 0, 1, 327715, 0, 1, 393251, 0, 1, 458787, 0, 1, 524323, 0, 1, -65500, 0, 1, 36, 0, 1, 65572, 0, 1, 131108, 0, 1, 196644, 0, 1, 262180, 0, 1, 327716, 0, 1, 393252, 0, 1, 458788, 0, 1, 524324, 0, 1, -65499, 0, 1, 37, 0, 1, 65573, 0, 1, 131109, 0, 1, 196645, 0, 1, 262181, 0, 1, 327717, 0, 1, 393253, 0, 1, 458789, 0, 1, 524325, 0, 1, -65498, 0, 1, 38, 0, 1, 65574, 0, 1, 131110, 0, 1, 196646, 0, 1, 262182, 0, 1, 327718, 0, 1, 393254, 0, 1, 458790, 0, 1, 524326, 0, 1, -65497, 0, 1, 39, 0, 1, 65575, 0, 1, 131111, 0, 1, 196647, 0, 1, 262183, 0, 1, 327719, 0, 1, 393255, 0, 1, 458791, 0, 1, 524327, 0, 1, -65496, 0, 1, 40, 0, 1, 65576, 0, 1, 131112, 0, 1, 196648, 0, 1, 262184, 0, 1, 327720, 0, 1, 393256, 0, 1, 458792, 0, 1, 524328, 0, 1, -262116, 0, 0, -196580, 0, 1, -131044, 0, 1, -262115, 0, 0, -196579, 0, 1, -131043, 0, 1, -262114, 0, 0, -196578, 0, 1, -131042, 0, 1, -262113, 0, 0, -196577, 0, 1, -131041, 0, 1, -262112, 65536, 0, -196576, 0, 1, -131040, 0, 1, -262111, 0, 0, -196575, 0, 1, -131039, 0, 1, -262110, 0, 0, -196574, 0, 1, -131038, 0, 1, -262109, 0, 0, -196573, 0, 1, -131037, 0, 1, -262108, 0, 0, -196572, 0, 1, -131036, 0, 1, -262107, 0, 0, -196571, 0, 1, -131035, 0, 1, -262106, 0, 0, -196570, 0, 1, -131034, 0, 1, -262105, 0, 0, -196569, 0, 1, -131033, 0, 1, -262104, 0, 0, -196568, 0, 1, -131032, 0, 1, -327648, 0, 0, -262103, 0, 1, -327639, 0, 0, -196567, 0, 1, -131031, 0, 1, -65495, 0, 1, 41, 0, 1, 65577, 0, 1, 131113, 0, 1, 196649, 0, 1, 262185, 0, 1, 327721, 0, 1, 393257, 0, 1, -524223, 0, 0, -458687, 0, 1, -393151, 0, 1, -327615, 0, 1, -262079, 0, 1, -196543, 0, 1, -131007, 0, 1, -458686, 0, 0, -393150, 0, 1, -327614, 0, 1, -262078, 0, 1, -196542, 0, 1, -131006, 0, 1, -393149, 0, 0, -327613, 0, 1, -262077, 0, 1, -196541, 0, 1, -131005, 0, 1, -327612, 0, 0, -262076, 0, 1, -196540, 0, 1, -131004, 0, 1, -262075, 0, 0, -196539, 0, 1, -131003, 0, 1, -262074, 0, 0, -196538, 0, 1, -131002, 0, 1, -262073, 0, 0, -196537, 0, 1, -131001, 0, 1, 458793, 0, 1, 524329, 0, 1, -262072, 0, 0, -196536, 0, 1, -131000, 0, 1, -262071, 0, 0, -196535, 0, 1, -130999, 0, 1, -262070, 0, 0, -196534, 0, 1, -130998, 0, 1, -262069, 0, 0, -196533, 0, 1, -130997, 0, 1, -262068, 0, 0, -196532, 0, 1, -130996, 0, 1, -262067, 0, 0, -196531, 0, 1, -130995, 0, 1, -262066, 0, 0, -196530, 0, 1, -130994, 0, 1, -262065, 0, 0, -196529, 0, 1, -130993, 0, 1, -262064, 0, 0, -196528, 0, 1, -130992, 0, 1, -262063, 0, 0, -196527, 0, 1, -130991, 0, 1, -262062, 0, 0, -196526, 0, 1, -130990, 0, 1, -196525, 0, 1, -130989, 0, 1, -196524, 0, 1, -130988, 0, 1, -196523, 0, 1, -130987, 0, 1, -196522, 0, 1, -130986, 0, 1, -196521, 0, 1, -130985, 0, 1, -196520, 0, 1, -130984, 0, 1, -196519, 0, 1, -130983, 0, 1, -196518, 0, 1, -130982, 0, 1, -196517, 0, 1, -130981, 0, 1, -196516, 0, 0, -130980, 0, 1, -130979, 0, 0, -65471, 0, 1, 65, 0, 1, 65601, 0, 1, -65470, 0, 1, 66, 0, 1, 65602, 0, 1, -65469, 0, 1, 67, 0, 1, 65603, 0, 1, -65468, 0, 1, 68, 0, 1, 65604, 0, 1, -65467, 0, 1, 69, 0, 1, 65605, 0, 1, -65466, 0, 1, 70, 0, 1, 65606, 0, 1, -65465, 0, 1, 71, 0, 1, 65607, 0, 1, -65464, 0, 1, 72, 0, 1, 65608, 0, 1, -65463, 0, 1, 73, 0, 1, 65609, 0, 1, -65462, 0, 1, 74, 0, 1, 65610, 0, 1, -65461, 0, 1, 75, 0, 1, 65611, 0, 1, -65460, 0, 1, 76, 0, 1, 65612, 0, 1, -65459, 0, 1, 77, 0, 1, 65613, 0, 1, -65458, 0, 1, 78, 0, 1, 65614, 0, 1, -65457, 0, 1, 79, 0, 1, 65615, 0, 1, -65456, 0, 1, 80, 0, 1, 65616, 0, 1, -65455, 0, 1, 81, 0, 1, 65617, 0, 1, -65454, 0, 1, 82, 0, 1, 65618, 0, 1, -65453, 0, 1, 83, 0, 1, 65619, 0, 1, -65452, 0, 1, 84, 0, 1, 65620, 0, 1, -65451, 0, 1, 85, 0, 1, 65621, 0, 1, -65450, 0, 1, 86, 0, 1, 65622, 0, 1, -65449, 0, 1, 87, 0, 1, 65623, 0, 1, -65448, 0, 1, 88, 0, 1, 65624, 0, 1, -65447, 0, 1, 89, 0, 1, 65625, 0, 1, -65446, 0, 1, 90, 0, 1, 65626, 0, 1, -65445, 0, 1, 91, 0, 1, 65627, 0, 1, -65444, 0, 1, 92, 0, 1, 65628, 0, 1, -65443, 0, 1, 93, 0, 1, 65629, 0, 1, 589865, 0, 1, 327722, 0, 1, 393258, 0, 1, 458794, 0, 1, 524330, 0, 1, 589866, 0, 1, 393259, 0, 1, 458795, 0, 1, 524331, 0, 1, 589867, 0, 1, 458796, 0, 1, 524332, 0, 1, 589868, 0, 1, 589869, 0, 1, 589870, 0, 1, 589871, 0, 1, 589872, 0, 1, 589873, 0, 1, 589874, 0, 1, 589875, 0, 1, 589876, 0, 1, 589877, 0, 1, 589878, 0, 1, 589879, 0, 1, 589880, 0, 1, 589881, 0, 1, 589882, 0, 1, 589883, 0, 1, 589884, 0, 1, 589885, 0, 1, 589886, 0, 1, 589887, 0, 1, 589888, 0, 1, 589889, 0, 1, 589890, 0, 1, 589891, 0, 1, 589892, 0, 1, 589893, 0, 1, 589894, 0, 1, 589895, 0, 1, 589896, 0, 1, 589897, 0, 1, 589898, 0, 1, 589899, 0, 1, 589900, 0, 1, 589901, 0, 1, 589902, 0, 1, 589903, 0, 1, 589904, 0, 1, 589905, 0, 1, 589906, 0, 1, 589907, 0, 1, 589908, 0, 1, 589909, 0, 1, 589910, 0, 1, 589911, 0, 1, 589912, 0, 1, 589913, 0, 1, 589914, 0, 1, 589915, 0, 1, 589916, 0, 1, 589917, 0, 1, 589918, 0, 1, 655402, 0, 1, 720938, 0, 1, 655403, 0, 1, 720939, 0, 1, 655404, 0, 1, 720940, 0, 1, 655405, 0, 1, 720941, 0, 1, 655406, 0, 1, 720942, 0, 1, 655407, 0, 1, 720943, 0, 1, 655408, 0, 1, 720944, 0, 1, 655409, 0, 1, 720945, 0, 1, 655410, 0, 1, 720946, 0, 1, 655411, 0, 1, 720947, 0, 1, 655412, 0, 1, 720948, 0, 1, 655413, 0, 1, 720949, 0, 1, 655414, 0, 1, 720950, 0, 1, 655415, 0, 1, 720951, 0, 1, 655416, 0, 1, 720952, 0, 1, 655417, 0, 1, 720953, 0, 1, 655418, 0, 1, 720954, 0, 1, 655419, 0, 1, 720955, 0, 1, 655420, 0, 1, 720956, 0, 1, 655421, 0, 1, 720957, 0, 1, 655422, 0, 1, 720958, 0, 1, 655423, 0, 1, 720959, 0, 1, 655424, 0, 1, 720960, 0, 1, 655425, 0, 1, 720961, 0, 1, 655426, 0, 1, 720962, 0, 1, 655427, 0, 1, 720963, 0, 1, 655428, 0, 1, 720964, 0, 1, 655429, 0, 1, 720965, 0, 1, 655430, 0, 1, 720966, 0, 1, 655431, 0, 1, 720967, 0, 1, 655432, 0, 1, 720968, 0, 1, 655433, 0, 1, 720969, 0, 1, 655434, 0, 1, 720970, 0, 1, 655435, 0, 1, 720971, 0, 1, 655436, 0, 1, 720972, 0, 1, 655437, 0, 1, 720973, 0, 1, 655438, 0, 1, 720974, 0, 1, 655439, 0, 1, 720975, 0, 1, 655440, 0, 1, 720976, 0, 1, 655441, 0, 1, 720977, 0, 1, 655442, 0, 1, 720978, 0, 1, 655443, 0, 1, 720979, 0, 1, 655444, 0, 1, 720980, 0, 1, 655445, 0, 1, 720981, 0, 1, 655446, 0, 1, 720982, 0, 1, 655447, 0, 1, 720983, 0, 1, 655448, 0, 1, 720984, 0, 1, 655449, 0, 1, 720985, 0, 1, 655450, 0, 1, 720986, 0, 1, 655451, 0, 1, 720987, 0, 1, 655452, 0, 1, 720988, 0, 1, 655453, 0, 1, 720989, 0, 1, 655454, 0, 1, 720990, 0, 1, 655401, 0, 1, 589919, 0, 1, 655455, 0, 1, 720991, 0, 1, 589920, 0, 1, 655456, 0, 1, 720992, 0, 1, 589921, 0, 1, 655457, 0, 1, 720993, 0, 1, 589922, 0, 1, 655458, 0, 1, 720994, 0, 1, 589923, 0, 1, 655459, 0, 1, 720995, 0, 1, 589924, 0, 1, 655460, 0, 1, 720996, 0, 1, 524388, 0, 1, 524389, 0, 1, 458854, 0, 1, 393318, 0, 1, 393319, 0, 1, 327783, 0, 1, 327784, 0, 1, 262248, 0, 1, 262249, 0, 1, 196713, 0, 1, 196714, 0, 1, 131178, 0, 1, -130960, 0, 1, -196496, 0, 1, -196495, 0, 1, -262031, 0, 0, -262030, 0, 0, -262029, 0, 0, -262028, 0, 0, -262027, 0, 0, -262026, 0, 0, -262025, 0, 0, -262024, 0, 0, -262023, 0, 0, -262022, 0, 0, -262021, 0, 0, -262020, 0, 0, -262019, 0, 0, 589925, 0, 1, 655461, 0, 1, 720997, 0, 1, 524390, 0, 1, 589926, 0, 1, 655462, 0, 1, 720998, 0, 1, 524391, 0, 1, 589927, 0, 1, 655463, 0, 1, 720999, 0, 1, 524392, 0, 1, 589928, 0, 1, 655464, 0, 1, 721000, 0, 1, 524393, 0, 1, 589929, 0, 1, 655465, 0, 1, 721001, 0, 1, 524394, 0, 1, 589930, 0, 1, 655466, 0, 1, 721002, 0, 1, 589931, 0, 1, 655467, 0, 1, 721003, 0, 1, 589932, 0, 1, 655468, 0, 1, 721004, 0, 1, 589933, 0, 1, 655469, 0, 1, 721005, 0, 1, 589934, 0, 1, 655470, 0, 1, 721006, 0, 1, 589935, 0, 1, 655471, 0, 1, 721007, 0, 1, 524400, 0, 1, 589936, 0, 1, 655472, 0, 1, 721008, 0, 1, 524401, 0, 1, 589937, 0, 1, 655473, 0, 1, 721009, 0, 1, 524402, 0, 1, 589938, 0, 1, 655474, 0, 1, 721010, 0, 1, 524403, 0, 1, 589939, 0, 1, 655475, 0, 1, 721011, 0, 1, 524404, 0, 1, 589940, 0, 1, 655476, 0, 1, 721012, 0, 1, 524405, 0, 1, 589941, 0, 1, 655477, 0, 1, 721013, 0, 1, 524406, 0, 1, 589942, 0, 1, 655478, 0, 1, 721014, 0, 1, 524407, 0, 1, 589943, 0, 1, 655479, 0, 1, 721015, 0, 1, 524408, 0, 1, 589944, 0, 1, 655480, 0, 1, 721016, 0, 1, 524409, 0, 1, 589945, 0, 1, 655481, 0, 1, 721017, 0, 1, 524410, 0, 1, 589946, 0, 1, 655482, 0, 1, 721018, 0, 1, 524411, 0, 1, 589947, 0, 1, 655483, 0, 1, 721019, 0, 1, 524412, 0, 1, 589948, 0, 1, 655484, 0, 1, 721020, 0, 1, 524413, 0, 1, 589949, 0, 1, 655485, 0, 1, 721021, 0, 1, -196494, 0, 1, -130958, 0, 1, -65422, 0, 1, 114, 0, 1, 65650, 0, 1, 131186, 0, 1, 196722, 0, 1, 262258, 0, 1, 327794, 0, 1, 393330, 0, 1, 458866, 0, 1, -196493, 0, 1, -130957, 0, 1, -65421, 0, 1, 115, 0, 1, 65651, 0, 1, 131187, 0, 1, 196723, 0, 1, 262259, 0, 1, 327795, 0, 1, 393331, 0, 1, 458867, 0, 1, -196492, 0, 1, -130956, 0, 1, -65420, 0, 1, 116, 0, 1, 65652, 0, 1, 131188, 0, 1, 196724, 0, 1, 262260, 0, 1, 327796, 0, 1, 393332, 0, 1, 458868, 0, 1, -196491, 0, 1, -130955, 0, 1, -65419, 0, 1, 117, 0, 1, 65653, 0, 1, 131189, 0, 1, 196725, 0, 1, 262261, 0, 1, 327797, 0, 1, 393333, 0, 1, 458869, 0, 1, -196490, 0, 1, -130954, 0, 1, -65418, 0, 1, 118, 0, 1, 65654, 0, 1, 131190, 0, 1, 196726, 0, 1, 262262, 0, 1, 327798, 0, 1, 393334, 0, 1, 458870, 0, 1, -196489, 0, 1, -130953, 0, 1, -65417, 0, 1, 119, 0, 1, 65655, 0, 1, 131191, 0, 1, 196727, 0, 1, 262263, 0, 1, 327799, 0, 1, 393335, 0, 1, 458871, 0, 1, -196488, 0, 1, -130952, 0, 1, -65416, 0, 1, 120, 0, 1, 65656, 0, 1, 131192, 0, 1, 196728, 0, 1, 262264, 0, 1, 327800, 0, 1, 393336, 0, 1, 458872, 0, 1, -196487, 0, 1, -130951, 0, 1, -65415, 0, 1, 121, 0, 1, 65657, 0, 1, 131193, 0, 1, 196729, 0, 1, 262265, 0, 1, 327801, 0, 1, 393337, 0, 1, 458873, 0, 1, -196486, 0, 1, -130950, 0, 1, -65414, 0, 1, 122, 0, 1, 65658, 0, 1, 131194, 0, 1, 196730, 0, 1, 262266, 0, 1, 327802, 0, 1, 393338, 0, 1, 458874, 0, 1, -196485, 0, 1, -130949, 0, 1, -65413, 0, 1, 123, 0, 1, 65659, 0, 1, 131195, 0, 1, 196731, 0, 1, 262267, 0, 1, 327803, 0, 1, 393339, 0, 1, 458875, 0, 1, -196484, 0, 1, -130948, 0, 1, -65412, 0, 1, 124, 0, 1, 65660, 0, 1, 131196, 0, 1, 196732, 0, 1, 262268, 0, 1, 327804, 0, 1, 393340, 0, 1, 458876, 0, 1, -196483, 0, 1, -130947, 0, 1, -65411, 0, 1, 125, 0, 1, 65661, 0, 1, 131197, 0, 1, 196733, 0, 1, 262269, 0, 1, 327805, 0, 1, 393341, 0, 1, 458877, 0, 1, 458855, 0, 1, 393320, 0, 1, 458856, 0, 1, 327785, 0, 1, 393321, 0, 1, 458857, 0, 1, 327786, 0, 1, 393322, 0, 1, 458858, 0, 1, 327792, 0, 1, 393328, 0, 1, 458864, 0, 1, -65424, 0, 1, 112, 0, 1, 65648, 0, 1, 131184, 0, 1, 196720, 0, 1, 262256, 0, 1, -130959, 0, 1, -65423, 0, 1, 113, 0, 1, 65649, 0, 1, 131185, 0, 1, 196721, 0, 1, 262257, 0, 1, 327793, 0, 1, 393329, 0, 1, 458865, 0, 1, 262250, 0, 1, -262044, 0, 0, -196508, 0, 1, -130972, 0, 1, -65436, 0, 1, 100, 0, 1, 65636, 0, 1, 131172, 0, 1, 196708, 0, 1, 262244, 0, 1, 327780, 0, 1, 393316, 0, 1, 458852, 0, 1, -262043, 0, 0, -196507, 0, 1, -130971, 0, 1, -65435, 0, 1, 101, 0, 1, 65637, 0, 1, 131173, 0, 1, 196709, 0, 1, 262245, 0, 1, 327781, 0, 1, 393317, 0, 1, 458853, 0, 1, -262042, 0, 0, -196506, 0, 1, -130970, 0, 1, -65434, 0, 1, 102, 0, 1, 65638, 0, 1, 131174, 0, 1, 196710, 0, 1, 262246, 0, 1, 327782, 0, 1, -262041, 0, 0, -196505, 0, 1, -130969, 0, 1, -65433, 0, 1, 103, 0, 1, 65639, 0, 1, 131175, 0, 1, 196711, 0, 1, 262247, 0, 1, -262040, 0, 0, -196504, 0, 1, -130968, 0, 1, -65432, 0, 1, 104, 0, 1, 65640, 0, 1, 131176, 0, 1, 196712, 0, 1, -262039, 0, 0, -196503, 0, 1, -130967, 0, 1, -65431, 0, 1, 105, 0, 1, 65641, 0, 1, 131177, 0, 1, -262038, 0, 0, -196502, 0, 1, -130966, 0, 1, -65430, 0, 1, 106, 0, 1, 65642, 0, 1, -262037, 0, 0, -196501, 0, 1, -130965, 0, 1, -65429, 0, 1, 107, 0, 1, 65643, 0, 1, 131179, 0, 1, 196715, 0, 1, 262251, 0, 1, 327787, 0, 1, 393323, 0, 1, 458859, 0, 1, -262036, 0, 0, -196500, 0, 1, -130964, 0, 1, -65428, 0, 1, 108, 0, 1, 65644, 0, 1, 131180, 0, 1, 196716, 0, 1, 262252, 0, 1, 327788, 0, 1, 393324, 0, 1, 458860, 0, 1, -262035, 0, 0, -196499, 0, 1, -130963, 0, 1, -65427, 0, 1, 109, 0, 1, 65645, 0, 1, 131181, 0, 1, 196717, 0, 1, 262253, 0, 1, 327789, 0, 1, 393325, 0, 1, 458861, 0, 1, -262034, 0, 0, -196498, 0, 1, -130962, 0, 1, -65426, 0, 1, 110, 0, 1, 65646, 0, 1, 131182, 0, 1, 196718, 0, 1, 262254, 0, 1, 327790, 0, 1, 393326, 0, 1, 458862, 0, 1, -262033, 0, 0, -196497, 0, 1, -130961, 0, 1, -65425, 0, 1, 111, 0, 1, 65647, 0, 1, 131183, 0, 1, 196719, 0, 1, 262255, 0, 1, 327791, 0, 1, 393327, 0, 1, 458863, 0, 1, -262032, 0, 0, 524395, 0, 1, 524396, 0, 1, 524397, 0, 1, 524398, 0, 1, 524399, 0, 1, -262053, 0, 0, -262061, 0, 0, -262060, 0, 0, -262059, 0, 0, -262058, 0, 0, -262057, 0, 0, -262056, 0, 0, -262055, 0, 0, -262054, 0, 0, -196482, 0, 1, -130946, 0, 1, -65410, 0, 1, 126, 0, 1, 65662, 0, 1, 131198, 0, 1, -196481, 0, 1, -130945, 0, 1, -65409, 0, 1, 127, 0, 1, 65663, 0, 1, 131199, 0, 1, -196480, 0, 1, -130944, 0, 1, -65408, 0, 1, 128, 0, 1, 65664, 0, 1, 131200, 0, 1, -196479, 0, 1, -130943, 0, 1, -65407, 0, 1, 129, 0, 1, 65665, 0, 1, 131201, 0, 1, -196478, 0, 1, -130942, 0, 1, -65406, 0, 1, 130, 0, 1, 65666, 0, 1, 131202, 0, 1, -196477, 0, 1, -130941, 0, 1, -65405, 0, 1, 131, 0, 1, 65667, 0, 1, 131203, 0, 1, -196476, 0, 1, -130940, 0, 1, -65404, 0, 1, 132, 0, 1, 65668, 0, 1, 131204, 0, 1, -196475, 0, 1, -130939, 0, 1, -65403, 0, 1, 133, 0, 1, 65669, 0, 1, 131205, 0, 1, -262018, 0, 0, -262017, 0, 0, -262016, 0, 0, -262015, 0, 0, -262014, 0, 0, -262013, 0, 0, -262012, 0, 0, -262011, 0, 0, -851824, 0, 0, -917359, 0, 0, -982894, 0, 0, -1048429, 0, 0, -786288, 0, 1, -786287, 0, 1, -786286, 0, 1, -786285, 0, 1, -851823, 0, 1, -851822, 0, 1, -851821, 0, 1, -917358, 0, 1, -917357, 0, 1, -982893, 0, 1, -982892, 0, 1, -917356, 0, 1, -851820, 0, 1, -786284, 0, 1, -982891, 0, 1, -917355, 0, 1, -851819, 0, 1, -786283, 0, 1, -982890, 0, 1, -917354, 0, 1, -851818, 0, 1, -786282, 0, 1, -982889, 0, 1, -917353, 0, 1, -851817, 0, 1, -786281, 0, 1, -982888, 0, 1, -917352, 0, 1, -851816, 0, 1, -786280, 0, 1, -1048428, 0, 0, -1048427, 0, 0, -1048426, 0, 0, -1048425, 0, 0, -1048424, 0, 0, -3080134, 0, 0, -917351, 0, 1, -851815, 0, 1, -786279, 0, 1, -917350, 0, 1, -851814, 0, 1, -786278, 0, 1, -917349, 0, 1, -851813, 0, 1, -786277, 0, 1, -917348, 0, 1, -851812, 0, 1, -786276, 0, 1, -851811, 0, 1, -786275, 0, 1, -851810, 0, 1, -786274, 0, 1, -851809, 0, 1, -786273, 0, 1, -851808, 0, 1, -786272, 0, 1, -982879, 0, 1, -917343, 0, 1, -851807, 0, 1, -786271, 0, 1, -1048415, 0, 0, -1048414, 0, 0, -982878, 0, 1, -1048413, 0, 0, -982877, 0, 1, -1048412, 0, 0, -982876, 0, 1, -1048411, 0, 0, -982875, 0, 1, -1113946, 0, 0, -1048410, 0, 1, -1113945, 0, 0, -1048409, 0, 1, -1113944, 0, 1, -1113943, 0, 1, -1113942, 0, 1, -1310549, 0, 0, -1245013, 0, 1, -1179477, 0, 1, -1113941, 0, 1, -1310548, 0, 0, -1310547, 0, 0, -1310546, 0, 0, -1310545, 0, 0, -1310544, 0, 0, -1310543, 0, 0, -1310542, 0, 0, -1310541, 0, 0, -1310540, 0, 0, -1310539, 0, 0, -1310538, 0, 0, -1245012, 0, 1, -1245011, 0, 1, -1245010, 0, 1, -1245009, 0, 1, -1245008, 0, 1, -1245007, 0, 1, -1245006, 0, 1, -1245005, 0, 1, -1245004, 0, 1, -1245003, 0, 1, -1245002, 0, 1, -1245001, 0, 1, -1310537, 0, 0, -1179480, 0, 0, -1179479, 0, 0, -1179478, 0, 0, -1179476, 0, 1, -1179475, 0, 1, -1179474, 0, 1, -1179473, 0, 1, -1179472, 0, 1, -1179471, 0, 1, -1179470, 0, 1, -1179469, 0, 1, -1179468, 0, 1, -1179467, 0, 1, -1179466, 0, 1, -1179465, 0, 1, -1245000, 0, 1, -1179464, 0, 1, -1244999, 0, 1, -1179463, 0, 1, -1244998, 0, 1, -1179462, 0, 1, -1244997, 0, 1, -1179461, 0, 1, -1244996, 0, 1, -1179460, 0, 1, -1310536, 0, 0, -1310535, 0, 0, -1310534, 0, 0, -1310533, 0, 0, -1310532, 0, 0, -1310531, 0, 0, -1310530, 0, 0, -1310529, 0, 0, -1244995, 0, 1, -1179459, 0, 1, -1244994, 0, 1, -1179458, 0, 1, -1244993, 0, 1, -1179457, 0, 1, -917481, 0, 1, -851945, 0, 1, -917480, 0, 1, -851944, 0, 1, -917479, 0, 1, -851943, 0, 1, -917478, 0, 1, -851942, 0, 1, -917477, 0, 1, -851941, 0, 1, -917476, 0, 1, -851940, 0, 1, -917475, 0, 1, -851939, 0, 1, -917474, 0, 1, -851938, 0, 1, -917473, 0, 1, -851937, 0, 1, -983017, 0, 0, -983016, 0, 0, -983015, 0, 0, -983014, 0, 0, -983013, 0, 0, -983012, 0, 0, -983011, 0, 0, -983010, 0, 0, -983009, 0, 0, 65507, 0, 1, 131043, 0, 1, 196579, 0, 1, 262115, 0, 1, 65508, 0, 1, 131044, 0, 1, 196580, 0, 1, 262116, 0, 1, 65509, 0, 1, 131045, 0, 1, 196581, 0, 1, 262117, 0, 1, 65510, 0, 1, 131046, 0, 1, 196582, 0, 1, 262118, 0, 1, 65511, 0, 1, 131047, 0, 1, 196583, 0, 1, 262119, 0, 1, 65512, 0, 1, 131048, 0, 1, 196584, 0, 1, 262120, 0, 1, 65513, 0, 1, 131049, 0, 1, 196585, 0, 1, 262121, 0, 1, 65514, 0, 1, 131050, 0, 1, 196586, 0, 1, 262122, 0, 1, 65515, 0, 1, 131051, 0, 1, 196587, 0, 1, 262123, 0, 1, 131052, 0, 1, 196588, 0, 1, 262124, 0, 1, -327712, 0, 1, -327711, 0, 1, -327710, 0, 1, -327709, 0, 1, -327708, 0, 1, -327707, 0, 1, -327706, 0, 1, -327705, 0, 1, -327704, 0, 1, -327703, 0, 1, -327702, 0, 1, -327701, 0, 1, -327700, 0, 1, -262176, 0, 1, -196640, 0, 1, -131104, 0, 1, -65568, 0, 1, -458784, 0, 1, -393248, 0, 1, -458783, 0, 1, -393247, 0, 1, -458782, 0, 1, -393246, 0, 1, -458781, 0, 1, -393245, 0, 1, -458780, 0, 1, -393244, 0, 1, -458779, 0, 1, -393243, 0, 1, -458778, 0, 1, -393242, 0, 1, -458777, 0, 1, -393241, 0, 1, -458776, 0, 1, -393240, 0, 1, -458775, 0, 1, -393239, 0, 1, -458774, 0, 1, -393238, 0, 1, -458773, 0, 1, -393237, 0, 1, -458772, 0, 1, -393236, 0, 1)
+
+[node name="Killzone" parent="." unique_id=8765688 instance=ExtResource("5_iywne")]
+position = Vector2(438, 439)
+instant_death = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1842952787]
+position = Vector2(0, 60)
+shape = SubResource("WorldBoundaryShape2D_p57ef")
+
+[node name="coins" type="Node" parent="." unique_id=1582486856]
+
+[node name="coin" parent="coins" unique_id=1240044219 instance=ExtResource("4_lbhrr")]
+position = Vector2(767, 325)
+
+[node name="coin10" parent="coins" unique_id=950213186 instance=ExtResource("4_lbhrr")]
+position = Vector2(1437, 440)
+
+[node name="coin11" parent="coins" unique_id=527746457 instance=ExtResource("4_lbhrr")]
+position = Vector2(1454, 456)
+
+[node name="coin12" parent="coins" unique_id=922371695 instance=ExtResource("4_lbhrr")]
+position = Vector2(1470, 473)
+
+[node name="coin13" parent="coins" unique_id=957233934 instance=ExtResource("4_lbhrr")]
+position = Vector2(1486, 488)
+
+[node name="coin14" parent="coins" unique_id=1054738916 instance=ExtResource("4_lbhrr")]
+position = Vector2(1502, 505)
+
+[node name="coin2" parent="coins" unique_id=397091357 instance=ExtResource("4_lbhrr")]
+position = Vector2(782, 325)
+
+[node name="coin3" parent="coins" unique_id=243215078 instance=ExtResource("4_lbhrr")]
+position = Vector2(798, 325)
+
+[node name="coin4" parent="coins" unique_id=1593546205 instance=ExtResource("4_lbhrr")]
+position = Vector2(814, 325)
+
+[node name="coin5" parent="coins" unique_id=1957296761 instance=ExtResource("4_lbhrr")]
+position = Vector2(830, 325)
+
+[node name="coin6" parent="coins" unique_id=1818034835 instance=ExtResource("4_lbhrr")]
+position = Vector2(846, 325)
+
+[node name="coin7" parent="coins" unique_id=1058873411 instance=ExtResource("4_lbhrr")]
+position = Vector2(862, 325)
+
+[node name="coin8" parent="coins" unique_id=1159637810 instance=ExtResource("4_lbhrr")]
+position = Vector2(878, 325)
+
+[node name="coin9" parent="coins" unique_id=1624180946 instance=ExtResource("4_lbhrr")]
+position = Vector2(894, 325)
+
+[node name="coin15" parent="coins" unique_id=845816482 instance=ExtResource("4_lbhrr")]
+position = Vector2(1518, 505)
+
+[node name="coin16" parent="coins" unique_id=231526468 instance=ExtResource("4_lbhrr")]
+position = Vector2(1533, 505)
+
+[node name="coin17" parent="coins" unique_id=76451522 instance=ExtResource("4_lbhrr")]
+position = Vector2(1549, 505)
+
+[node name="coin18" parent="coins" unique_id=1662701436 instance=ExtResource("4_lbhrr")]
+position = Vector2(1565, 490)
+
+[node name="coin19" parent="coins" unique_id=1481594690 instance=ExtResource("4_lbhrr")]
+position = Vector2(1581, 477)
+
+[node name="coin20" parent="coins" unique_id=1069837529 instance=ExtResource("4_lbhrr")]
+position = Vector2(1597, 461)
+
+[node name="coin21" parent="coins" unique_id=1501610213 instance=ExtResource("4_lbhrr")]
+position = Vector2(1613, 478)
+
+[node name="coin22" parent="coins" unique_id=1762267557 instance=ExtResource("4_lbhrr")]
+position = Vector2(1629, 491)
+
+[node name="coin23" parent="coins" unique_id=464054372 instance=ExtResource("4_lbhrr")]
+position = Vector2(1645, 505)
+
+[node name="coin24" parent="coins" unique_id=1253569958 instance=ExtResource("4_lbhrr")]
+position = Vector2(1678, 505)
+
+[node name="coin26" parent="coins" unique_id=516618346 instance=ExtResource("4_lbhrr")]
+position = Vector2(1406, 708)
+
+[node name="coin27" parent="coins" unique_id=1039849787 instance=ExtResource("4_lbhrr")]
+position = Vector2(1342, 708)
+
+[node name="coin28" parent="coins" unique_id=1491635026 instance=ExtResource("4_lbhrr")]
+position = Vector2(1278, 708)
+
+[node name="coin29" parent="coins" unique_id=1450750705 instance=ExtResource("4_lbhrr")]
+position = Vector2(1215, 708)
+
+[node name="coin30" parent="coins" unique_id=951928242 instance=ExtResource("4_lbhrr")]
+position = Vector2(1166, 708)
+
+[node name="coin25" parent="coins" unique_id=2129070683 instance=ExtResource("4_lbhrr")]
+position = Vector2(1661, 505)
+
+[node name="Platforms" type="Node" parent="." unique_id=1282873299]
+
+[node name="Grass" type="Node" parent="Platforms" unique_id=289085059]
+
+[node name="Platform2" parent="Platforms/Grass" unique_id=1642395836 instance=ExtResource("3_lnu2h")]
+position = Vector2(655, 554)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Platforms/Grass/Platform2" unique_id=758715899]
+libraries/ = SubResource("AnimationLibrary_5newe")
+autoplay = &"new_animation"
+
+[node name="Platform3" parent="Platforms/Grass" unique_id=703136466 instance=ExtResource("3_lnu2h")]
+position = Vector2(1973, 694)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Platforms/Grass/Platform3" unique_id=1398810141]
+libraries/ = SubResource("AnimationLibrary_sgl2t")
+autoplay = &"new_animation"
+
+[node name="Platform4" parent="Platforms/Grass" unique_id=645073249 instance=ExtResource("3_lnu2h")]
+position = Vector2(2517, 485)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Platforms/Grass/Platform4" unique_id=1452171239]
+libraries/ = SubResource("AnimationLibrary_qouja")
+autoplay = &"new_animation"
+
+[node name="Platform5" parent="Platforms/Grass" unique_id=1240435806 instance=ExtResource("3_lnu2h")]
+position = Vector2(2677, 374)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Platforms/Grass/Platform5" unique_id=592116538]
+libraries/ = SubResource("AnimationLibrary_js0lu")
+autoplay = &"new_animation"
+
+[node name="Platform" parent="Platforms/Grass" unique_id=934235465 instance=ExtResource("3_lnu2h")]
+position = Vector2(654, 596)
+
+[node name="mini_platform" parent="Platforms/Grass" unique_id=1554860767 instance=ExtResource("8_vtaks")]
+position = Vector2(910, 458)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Platforms/Grass/mini_platform" unique_id=162212830]
+libraries/ = SubResource("AnimationLibrary_pl11u")
+autoplay = &"new_animation"
+
+[node name="Labels" type="Node" parent="." unique_id=1866967598]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1458245292]
+
+[node name="Pause_menuv2" parent="CanvasLayer" unique_id=1754783365 instance=ExtResource("12_dinhu")]
+offset_left = 9.0
+offset_top = -4.0
+offset_right = -1082.0
+offset_bottom = -585.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Shop" parent="." unique_id=448595549 instance=ExtResource("13_kvuet")]
+position = Vector2(1934, 61.315)
+
+[node name="HouseExterior" type="Sprite2D" parent="." unique_id=801875793]
+position = Vector2(90, 288)
+scale = Vector2(2, 2)
+texture = ExtResource("13_trtic")
+
+[node name="PorteMaison" type="Area2D" parent="HouseExterior" unique_id=1653639295]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("14_ir15t")
+target_scene = "uid://d3hld1ti3my08"
+save_return_position = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HouseExterior/PorteMaison" unique_id=274648813]
+position = Vector2(5, 19.5)
+shape = SubResource("RectangleShape2D_ca42v")
+
+[node name="Traps" type="Node" parent="." unique_id=1884636167]
+
+[node name="Fixed" type="Node" parent="Traps" unique_id=237859955]
+
+[node name="FixedSpikes" parent="Traps/Fixed" unique_id=177267821 instance=ExtResource("17_rysoc")]
+position = Vector2(494, 666)
+
+[node name="FixedSpikes3" parent="Traps/Fixed" unique_id=1156498393 instance=ExtResource("17_rysoc")]
+position = Vector2(2862, 346)
+
+[node name="FixedSpikes4" parent="Traps/Fixed" unique_id=1743534794 instance=ExtResource("17_rysoc")]
+position = Vector2(3062, 298)
+spikes = "four_spikes"
+
+[node name="FixedSpikes2" parent="Traps/Fixed" unique_id=1350433012 instance=ExtResource("17_rysoc")]
+position = Vector2(590, 666)
+
+[node name="Bait" type="Node" parent="Traps" unique_id=799416384]
+
+[node name="BaitSpikes" parent="Traps/Bait" unique_id=848760270 instance=ExtResource("16_ca42v")]
+position = Vector2(1022, 506)
+
+[node name="BaitSpikes2" parent="Traps/Bait" unique_id=87284760 instance=ExtResource("16_ca42v")]
+position = Vector2(1526, 714)
+
+[node name="BaitSpikes3" parent="Traps/Bait" unique_id=1157206221 instance=ExtResource("16_ca42v")]
+position = Vector2(1642, 714)
+
+[node name="BaitSpikes4" parent="Traps/Bait" unique_id=1736442175 instance=ExtResource("16_ca42v")]
+position = Vector2(1789, 714)
+
+[node name="BaitSpikes5" parent="Traps/Bait" unique_id=1138637359 instance=ExtResource("16_ca42v")]
+position = Vector2(1741, 714)
+
+[node name="Checkpoint" type="Node" parent="." unique_id=311178169]
+
+[node name="checkpoint" parent="Checkpoint" unique_id=625624669 instance=ExtResource("14_trtic")]
+position = Vector2(239, 620)
+checkpoint_order = 1
+
+[node name="checkpoint4" parent="Checkpoint" unique_id=1555024214 instance=ExtResource("14_trtic")]
+position = Vector2(1155.0001, 700)
+checkpoint_order = 4
+
+[node name="checkpoint6" parent="Checkpoint" unique_id=739799317 instance=ExtResource("14_trtic")]
+position = Vector2(2280.9998, 492)
+checkpoint_order = 5
+
+[node name="Slime" type="Node" parent="." unique_id=464994062]
+
+[node name="Slime" parent="Slime" unique_id=145374235 instance=ExtResource("6_p57ef")]
+position = Vector2(863, 500)
+
+[node name="Slime2" parent="Slime" unique_id=416867100 instance=ExtResource("6_p57ef")]
+position = Vector2(654, 628)
+
+[node name="Slime3" parent="Slime" unique_id=217520849 instance=ExtResource("6_p57ef")]
+position = Vector2(936, 500)
+
+[node name="Slime4" parent="Slime" unique_id=612415105 instance=ExtResource("6_p57ef")]
+position = Vector2(2784, 308)
+
+[node name="Slime5" parent="Slime" unique_id=445269857 instance=ExtResource("6_p57ef")]
+position = Vector2(2932, 356)
+
+[node name="Slime6" parent="Slime" unique_id=1060167951 instance=ExtResource("6_p57ef")]
+position = Vector2(2992, 308)
+
+[node name="Slime7" parent="Slime" unique_id=1034053565 instance=ExtResource("6_p57ef")]
+position = Vector2(3104, 276)
+
+[node name="crumble" type="Node" parent="." unique_id=690895113]
+
+[node name="CrumbleTile2" parent="crumble" unique_id=2096923006 instance=ExtResource("17_ssvqc")]
+position = Vector2(1086, 520)
+
+[node name="CrumbleTile5" parent="crumble" unique_id=371068658 instance=ExtResource("17_ssvqc")]
+position = Vector2(1134, 520)
+
+[node name="CrumbleTile8" parent="crumble" unique_id=1056025429 instance=ExtResource("17_ssvqc")]
+position = Vector2(1182, 520)
+
+[node name="CrumbleTile7" parent="crumble" unique_id=722087539 instance=ExtResource("17_ssvqc")]
+position = Vector2(1166, 520)
+
+[node name="CrumbleTile9" parent="crumble" unique_id=1162250929 instance=ExtResource("17_ssvqc")]
+position = Vector2(1198, 520)
+
+[node name="CrumbleTile10" parent="crumble" unique_id=1693524186 instance=ExtResource("17_ssvqc")]
+position = Vector2(1214, 520)
+
+[node name="CrumbleTile11" parent="crumble" unique_id=36965095 instance=ExtResource("17_ssvqc")]
+position = Vector2(1230, 520)
+
+[node name="CrumbleTile12" parent="crumble" unique_id=1332344506 instance=ExtResource("17_ssvqc")]
+position = Vector2(1246, 520)
+
+[node name="CrumbleTile13" parent="crumble" unique_id=539189975 instance=ExtResource("17_ssvqc")]
+position = Vector2(1262, 520)
+
+[node name="CrumbleTile14" parent="crumble" unique_id=1551941176 instance=ExtResource("17_ssvqc")]
+position = Vector2(1278, 520)
+
+[node name="CrumbleTile15" parent="crumble" unique_id=2103841558 instance=ExtResource("17_ssvqc")]
+position = Vector2(1294, 520)
+
+[node name="CrumbleTile16" parent="crumble" unique_id=1177629351 instance=ExtResource("17_ssvqc")]
+position = Vector2(1310, 520)
+
+[node name="CrumbleTile17" parent="crumble" unique_id=2122184527 instance=ExtResource("17_ssvqc")]
+position = Vector2(1326, 520)
+
+[node name="CrumbleTile18" parent="crumble" unique_id=619224794 instance=ExtResource("17_ssvqc")]
+position = Vector2(1342, 520)
+
+[node name="CrumbleTile20" parent="crumble" unique_id=328487608 instance=ExtResource("17_ssvqc")]
+position = Vector2(1374, 520)
+
+[node name="CrumbleTile21" parent="crumble" unique_id=2131188908 instance=ExtResource("17_ssvqc")]
+position = Vector2(1390, 520)
+
+[node name="CrumbleTile22" parent="crumble" unique_id=1230043032 instance=ExtResource("17_ssvqc")]
+position = Vector2(1406, 520)
+
+[node name="CrumbleTile23" parent="crumble" unique_id=2028504276 instance=ExtResource("17_ssvqc")]
+position = Vector2(1422, 520)
+
+[node name="CrumbleTile19" parent="crumble" unique_id=1857351206 instance=ExtResource("17_ssvqc")]
+position = Vector2(1358, 520)
+
+[node name="CrumbleTile4" parent="crumble" unique_id=1181715542 instance=ExtResource("17_ssvqc")]
+position = Vector2(1118, 520)
+
+[node name="CrumbleTile6" parent="crumble" unique_id=917437525 instance=ExtResource("17_ssvqc")]
+position = Vector2(1150, 520)
+
+[node name="CrumbleTile3" parent="crumble" unique_id=1727065930 instance=ExtResource("17_ssvqc")]
+position = Vector2(1102, 520)
+
+[node name="CrumbleTile" parent="crumble" unique_id=1302766401 instance=ExtResource("17_ssvqc")]
+position = Vector2(1070, 520)
+
+[node name="Stalactite" type="Node" parent="." unique_id=1029555258]
+
+[node name="stalactite" parent="Stalactite" unique_id=1878520311 instance=ExtResource("27_qnb83")]
+position = Vector2(1447, 615)
+
+[node name="stalactite2" parent="Stalactite" unique_id=71714950 instance=ExtResource("27_qnb83")]
+position = Vector2(1732, 615)
+
+[node name="stalactite3" parent="Stalactite" unique_id=929286911 instance=ExtResource("27_qnb83")]
+position = Vector2(1739, 615)
+
+[node name="stalactite7" parent="Stalactite" unique_id=1810174473 instance=ExtResource("27_qnb83")]
+position = Vector2(1787, 615)
+
+[node name="stalactite8" parent="Stalactite" unique_id=1673685696 instance=ExtResource("27_qnb83")]
+position = Vector2(1764, 615)
+
+[node name="stalactite4" parent="Stalactite" unique_id=1900744466 instance=ExtResource("27_qnb83")]
+position = Vector2(1624, 615)
+texture = ExtResource("28_sww3w")
+
+[node name="stalactite9" parent="Stalactite" unique_id=1287013632 instance=ExtResource("27_qnb83")]
+position = Vector2(1756, 615)
+texture = ExtResource("28_sww3w")
+
+[node name="stalactite11" parent="Stalactite" unique_id=1181851530 instance=ExtResource("27_qnb83")]
+position = Vector2(1773, 615)
+texture = ExtResource("28_sww3w")
+
+[node name="stalactite12" parent="Stalactite" unique_id=1596776876 instance=ExtResource("27_qnb83")]
+position = Vector2(1797, 615)
+texture = ExtResource("28_sww3w")
+
+[node name="stalactite10" parent="Stalactite" unique_id=627432563 instance=ExtResource("27_qnb83")]
+position = Vector2(1747, 615)
+texture = ExtResource("28_sww3w")
+
+[node name="stalactite5" parent="Stalactite" unique_id=1719916493 instance=ExtResource("27_qnb83")]
+position = Vector2(1724, 615)
+texture = ExtResource("28_sww3w")
+
+[node name="stalactite6" parent="Stalactite" unique_id=923244714 instance=ExtResource("27_qnb83")]
+position = Vector2(1661, 615)
+texture = ExtResource("28_sww3w")
+
+[node name="CaveEntrance" type="Area2D" parent="." unique_id=501784560]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("20_37s47")
+target_scene = "uid://vrmyfx438cqs"
+
+[node name="Sprite2D" type="Sprite2D" parent="CaveEntrance" unique_id=165288460]
+position = Vector2(3329, -64)
+texture = ExtResource("28_suyxu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CaveEntrance" unique_id=769819325]
+position = Vector2(3324, -65)
+shape = SubResource("RectangleShape2D_1kice")
+
+[node name="InteractPrompt" type="Label" parent="CaveEntrance" unique_id=1965327516]
+offset_left = 3319.0
+offset_top = -68.0
+offset_right = 3388.0
+offset_bottom = -35.0
+scale = Vector2(0.2, 0.2)
+theme_override_fonts/font = ExtResource("22_bt5mj")
+theme_override_font_sizes/font_size = 24
+text = "[E/△]"
+horizontal_alignment = 1
+
+[node name="CaveBackground" type="CanvasLayer" parent="." unique_id=1662849262]
+layer = -116
+script = ExtResource("22_bhx41")
+layers = Array[ExtResource("23_qnb83")]([SubResource("Resource_qouja"), SubResource("Resource_wljb1"), SubResource("Resource_v2yb1"), SubResource("Resource_js0lu")])
+
+[node name="Secrets" type="Node" parent="." unique_id=2137532073]
+
+[node name="SceneMusic" type="Node" parent="." unique_id=1274045745]
+script = ExtResource("29_sgl2t")
+stream = ExtResource("30_sgl2t")
+
+[node name="Player" parent="." unique_id=1376216470 instance=ExtResource("1_uwrxv")]
+position = Vector2(135.67938, 322.11133)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=840216451]
+position = Vector2(-1, -24.695)
+zoom = Vector2(3, 3)
+limit_left = -9999955
+limit_top = -10000052
+limit_right = 10000045
+limit_bottom = 743
+limit_smoothed = true
+position_smoothing_enabled = true
+
+[node name="secrets" type="Node" parent="." unique_id=1817195497]
+
+[node name="SecretMusic2" type="Area2D" parent="secrets" unique_id=2113728021]
+position = Vector2(-17.542206, 493.50613)
+script = ExtResource("31_wljb1")
+stream = ExtResource("31_v2yb1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="secrets/SecretMusic2" unique_id=640628386]
+position = Vector2(-0.4577942, 2.493866)
+shape = SubResource("RectangleShape2D_gxtfn")
+
+[node name="SecretPage2" parent="secrets" unique_id=1342063134 instance=ExtResource("28_sgl2t")]
+z_index = 0
+position = Vector2(-84, 550)
+
+[node name="SecretMusic1" type="Area2D" parent="secrets" unique_id=2076706589]
+position = Vector2(66, 294)
+script = ExtResource("31_wljb1")
+stream = ExtResource("31_v2yb1")
+
+[node name="SecretPage3" parent="secrets" unique_id=2080252590 instance=ExtResource("28_sgl2t")]
+position = Vector2(830, 261)
+page_index = 1
+
+[node name="Platform" parent="secrets" unique_id=1928513481 instance=ExtResource("3_lnu2h")]
+position = Vector2(830, 269)
+
+[node name="Sprite2D" parent="secrets/Platform" index="0" unique_id=763924571]
+visible = false
+
+[node name="SecretMusic3" type="Area2D" parent="secrets" unique_id=331883151]
+position = Vector2(830.0131, 237.37985)
+script = ExtResource("31_wljb1")
+stream = ExtResource("31_v2yb1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="secrets/SecretMusic3" unique_id=783286514]
+position = Vector2(2.9868774, -4.3798523)
+shape = SubResource("RectangleShape2D_js0lu")
+
+[editable path="secrets/Platform"]

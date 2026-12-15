@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cl8gflnufyeqe"]
+
+[ext_resource type="PackedScene" uid="uid://cjo00le7ryi02" path="res://scenes/boss_dead.tscn" id="1_6e84v"]
+
+[node name="Node2D" type="Node2D" unique_id=757178265]
+
+[node name="boss_dead" parent="." unique_id=2123257329 instance=ExtResource("1_6e84v")]
+position = Vector2(563, 295)

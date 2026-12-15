@@ -1,0 +1,450 @@
+[gd_scene format=3 uid="uid://cplh2wp4v5d4s"]
+
+[ext_resource type="Script" uid="uid://cqxqw7xf15krt" path="res://scripts/levels.gd" id="1_jj4e6"]
+[ext_resource type="Texture2D" uid="uid://q0ahxec2tg5o" path="res://assets/UI/Buttons/carré/normal.png" id="1_ly2og"]
+[ext_resource type="Texture2D" uid="uid://cw8tdoitvxnt1" path="res://assets/UI/Buttons/carré/pressed.png" id="2_jj4e6"]
+[ext_resource type="Texture2D" uid="uid://bougpcuv2jtx0" path="res://assets/UI/Buttons/carré/hover.png" id="3_byla0"]
+[ext_resource type="Texture2D" uid="uid://dafi35b3v0kti" path="res://assets/UI/Buttons/carré/disabled.png" id="4_r44b6"]
+[ext_resource type="FontFile" uid="uid://cqxhs7fs5biid" path="res://assets/fonts/PixelOperator8.ttf" id="6_6g56m"]
+[ext_resource type="Texture2D" uid="uid://ums47fpynbhu" path="res://assets/sprites/world_tileset.png" id="6_byla0"]
+[ext_resource type="Texture2D" uid="uid://vl5mkv6osnpy" path="res://assets/UI/Buttons/rectangle/Normal.png" id="6_ibiju"]
+[ext_resource type="Texture2D" uid="uid://d15kkmsntanfg" path="res://assets/UI/Buttons/rectangle/Pressed.png" id="7_00hpi"]
+[ext_resource type="Texture2D" uid="uid://bha6haqrvecc3" path="res://assets/UI/Buttons/rectangle/Hover.png" id="8_6g56m"]
+[ext_resource type="PackedScene" uid="uid://bwkcaft4g3813" path="res://scenes/player.tscn" id="10_00hpi"]
+[ext_resource type="Texture2D" uid="uid://dvvwafkvdkift" path="res://assets/UI/Buttons/main.png" id="12_hbvtp"]
+[ext_resource type="PackedScene" uid="uid://ik7j8v173b7v" path="res://scenes/coin.tscn" id="13_8i0b8"]
+[ext_resource type="Script" uid="uid://bhr4x1bkdfko4" path="res://scripts/coin_menu.gd" id="14_3vv5q"]
+[ext_resource type="PackedScene" uid="uid://cveukr0fuhjfh" path="res://scenes/teleport.tscn" id="15_3vv5q"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_r44b6"]
+texture = ExtResource("6_byla0")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:0/0 = 0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -6.497635, 8, 0.5076275, -8, -1.4213572, -8, -1.3198318)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -5.9900074, 8, -5.9900074, 8, 0.91372967, -8, 0.91372967)
+11:0/0 = 0
+11:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6.4749136, 8, -8, 8, -1.2590103, -8, 0.17985916)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:1/0 = 0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:1/0 = 0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:1/0 = 0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:1/0 = 0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -6.497635, 8, 0.5076275, -8, -1.4213572, -8, -1.3198318)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -5.9900074, 8, -5.9900074, 8, 0.91372967, -8, 0.91372967)
+11:1/0 = 0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6.4749136, 8, -8, 8, -1.2590103, -8, 0.17985916)
+0:2/0 = 0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:2/0 = 0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+2:2/0 = 0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+3:2/0 = 0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:2/0 = 0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:2/0 = 0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:2/0 = 0
+9:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -6.497635, 8, 0.5076275, -8, -1.4213572, -8, -1.3198318)
+10:2/0 = 0
+10:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -5.9900074, 8, -5.9900074, 8, 0.91372967, -8, 0.91372967)
+11:2/0 = 0
+11:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -6.4749136, 8, -8, 8, -1.2590103, -8, 0.17985916)
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:3/0 = 0
+9:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+7:4/0 = 0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:4/0 = 0
+9:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+1:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+3:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+6:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+2:4/size_in_atlas = Vector2i(3, 3)
+2:4/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_1jewu"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_r44b6")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n10dd"]
+size = Vector2(9, 18)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_3vv5q"]
+normal = Vector2(0.9997831, -0.020828815)
+
+[node name="Levels" type="Node2D" unique_id=1442763128]
+script = ExtResource("1_jj4e6")
+
+[node name="buttons" type="Node" parent="." unique_id=392023093]
+
+[node name="level1" type="TextureButton" parent="buttons" unique_id=130705007]
+offset_left = 367.0
+offset_top = 102.0
+offset_right = 579.0
+offset_bottom = 299.0
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("1_ly2og")
+texture_pressed = ExtResource("2_jj4e6")
+texture_hover = ExtResource("3_byla0")
+texture_disabled = ExtResource("4_r44b6")
+
+[node name="Label" type="Label" parent="buttons/level1" unique_id=490579776]
+layout_mode = 0
+offset_left = 49.999996
+offset_top = 49.999996
+offset_right = 150.0
+offset_bottom = 151.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_6g56m")
+theme_override_font_sizes/font_size = 100
+text = "1"
+
+[node name="level2" type="TextureButton" parent="buttons" unique_id=385866254]
+offset_left = 416.0
+offset_top = 102.0
+offset_right = 628.0
+offset_bottom = 299.0
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("1_ly2og")
+texture_pressed = ExtResource("2_jj4e6")
+texture_hover = ExtResource("3_byla0")
+texture_disabled = ExtResource("4_r44b6")
+
+[node name="Label2" type="Label" parent="buttons/level2" unique_id=1381439839]
+layout_mode = 0
+offset_left = 54.99994
+offset_top = 45.0
+offset_right = 154.99994
+offset_bottom = 146.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_6g56m")
+theme_override_font_sizes/font_size = 100
+text = "2"
+
+[node name="level3" type="TextureButton" parent="buttons" unique_id=1791713588]
+offset_left = 467.0
+offset_top = 102.0
+offset_right = 679.0
+offset_bottom = 299.0
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("1_ly2og")
+texture_pressed = ExtResource("2_jj4e6")
+texture_hover = ExtResource("3_byla0")
+texture_disabled = ExtResource("4_r44b6")
+
+[node name="Label3" type="Label" parent="buttons/level3" unique_id=904553501]
+layout_mode = 0
+offset_left = 54.99991
+offset_top = 45.0
+offset_right = 154.99991
+offset_bottom = 146.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_6g56m")
+theme_override_font_sizes/font_size = 100
+text = "3"
+
+[node name="level4" type="TextureButton" parent="buttons" unique_id=495932834]
+offset_left = 518.0
+offset_top = 102.0
+offset_right = 730.0
+offset_bottom = 299.0
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("1_ly2og")
+texture_pressed = ExtResource("2_jj4e6")
+texture_hover = ExtResource("3_byla0")
+texture_disabled = ExtResource("4_r44b6")
+
+[node name="Label4" type="Label" parent="buttons/level4" unique_id=1425403763]
+layout_mode = 0
+offset_left = 55.00006
+offset_top = 45.0
+offset_right = 155.00006
+offset_bottom = 146.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_6g56m")
+theme_override_font_sizes/font_size = 100
+text = "4"
+
+[node name="level5" type="TextureButton" parent="buttons" unique_id=138405069]
+offset_left = 569.0
+offset_top = 102.0
+offset_right = 781.0
+offset_bottom = 299.0
+scale = Vector2(0.2, 0.2)
+texture_normal = ExtResource("1_ly2og")
+texture_pressed = ExtResource("2_jj4e6")
+texture_hover = ExtResource("3_byla0")
+texture_disabled = ExtResource("4_r44b6")
+
+[node name="Label5" type="Label" parent="buttons/level5" unique_id=1093042496]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 50.0
+offset_right = 160.0
+offset_bottom = 151.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_6g56m")
+theme_override_font_sizes/font_size = 100
+text = "5"
+
+[node name="Back" type="TextureButton" parent="buttons" unique_id=107855402]
+offset_left = 348.0
+offset_top = 191.0
+offset_right = 686.0
+offset_bottom = 319.0
+scale = Vector2(0.1, 0.1)
+texture_normal = ExtResource("6_ibiju")
+texture_pressed = ExtResource("7_00hpi")
+texture_hover = ExtResource("8_6g56m")
+
+[node name="back" type="Label" parent="buttons/Back" unique_id=725099809]
+layout_mode = 0
+offset_left = 59.999992
+offset_top = 30.0
+offset_right = 300.0
+offset_bottom = 91.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("6_6g56m")
+theme_override_font_sizes/font_size = 60
+text = "Back"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=565026882]
+position = Vector2(488, 124)
+zoom = Vector2(4, 4)
+
+[node name="TileMap" type="TileMap" parent="." unique_id=1524522188]
+tile_set = SubResource("TileSet_1jewu")
+format = 2
+layer_0/name = "back"
+layer_0/tile_data = PackedInt32Array(131093, 0, 11, 196629, 0, 11, 262165, 0, 11, 327701, 0, 12, 393237, 0, 13, 458773, 0, 13, 524309, 0, 13, 589845, 0, 14, 655381, 0, 15, 720917, 0, 15, 786453, 0, 15, 131094, 0, 11, 196630, 0, 11, 262166, 0, 11, 327702, 0, 12, 393238, 0, 13, 458774, 0, 13, 524310, 0, 13, 589846, 0, 14, 655382, 0, 15, 720918, 0, 15, 786454, 0, 15, 131095, 0, 11, 196631, 0, 11, 262167, 0, 11, 327703, 0, 12, 393239, 0, 13, 458775, 0, 13, 524311, 0, 13, 589847, 0, 14, 655383, 0, 15, 720919, 0, 15, 786455, 0, 15, 131096, 0, 11, 196632, 0, 11, 262168, 0, 11, 327704, 0, 12, 393240, 0, 13, 458776, 0, 13, 524312, 0, 13, 589848, 0, 14, 655384, 0, 15, 720920, 0, 15, 786456, 0, 15, 131097, 0, 11, 196633, 0, 11, 262169, 0, 11, 327705, 0, 12, 393241, 0, 13, 458777, 0, 13, 524313, 0, 13, 589849, 0, 14, 655385, 0, 15, 720921, 0, 15, 786457, 0, 15, 131098, 0, 11, 196634, 0, 11, 262170, 0, 11, 327706, 0, 12, 393242, 0, 13, 458778, 0, 13, 524314, 0, 13, 589850, 0, 14, 655386, 0, 15, 720922, 0, 15, 786458, 0, 15, 131099, 0, 11, 196635, 0, 11, 262171, 0, 11, 327707, 0, 12, 393243, 0, 13, 458779, 0, 13, 524315, 0, 13, 589851, 0, 14, 655387, 0, 15, 720923, 0, 15, 786459, 0, 15, 131100, 0, 11, 196636, 0, 11, 262172, 0, 11, 327708, 0, 12, 393244, 0, 13, 458780, 0, 13, 524316, 0, 13, 589852, 0, 14, 655388, 0, 15, 720924, 0, 15, 786460, 0, 15, 131101, 0, 11, 196637, 0, 11, 262173, 0, 11, 327709, 0, 12, 393245, 0, 13, 458781, 0, 13, 524317, 0, 13, 589853, 0, 14, 655389, 0, 15, 720925, 0, 15, 786461, 0, 15, 131102, 0, 11, 196638, 0, 11, 262174, 0, 11, 327710, 0, 12, 393246, 0, 13, 458782, 0, 13, 524318, 0, 13, 589854, 0, 14, 655390, 0, 15, 720926, 0, 15, 786462, 0, 15, 131103, 0, 11, 196639, 0, 11, 262175, 0, 11, 327711, 0, 12, 393247, 0, 13, 458783, 0, 13, 524319, 0, 13, 589855, 0, 14, 655391, 0, 15, 720927, 0, 15, 786463, 0, 15, 131104, 0, 11, 196640, 0, 11, 262176, 0, 11, 327712, 0, 12, 393248, 0, 13, 458784, 0, 13, 524320, 0, 13, 589856, 0, 14, 655392, 0, 15, 720928, 0, 15, 786464, 0, 15, 131105, 0, 11, 196641, 0, 11, 262177, 0, 11, 327713, 0, 12, 393249, 0, 13, 458785, 0, 13, 524321, 0, 13, 589857, 0, 14, 655393, 0, 15, 720929, 0, 15, 786465, 0, 15, 131106, 0, 11, 196642, 0, 11, 262178, 0, 11, 327714, 0, 12, 393250, 0, 13, 458786, 0, 13, 524322, 0, 13, 589858, 0, 14, 655394, 0, 15, 720930, 0, 15, 786466, 0, 15, 131107, 0, 11, 196643, 0, 11, 262179, 0, 11, 327715, 0, 12, 393251, 0, 13, 458787, 0, 13, 524323, 0, 13, 589859, 0, 14, 655395, 0, 15, 720931, 0, 15, 786467, 0, 15, 131108, 0, 11, 196644, 0, 11, 262180, 0, 11, 327716, 0, 12, 393252, 0, 13, 458788, 0, 13, 524324, 0, 13, 589860, 0, 14, 655396, 0, 15, 720932, 0, 15, 786468, 0, 15, 131109, 0, 11, 196645, 0, 11, 262181, 0, 11, 327717, 0, 12, 393253, 0, 13, 458789, 0, 13, 524325, 0, 13, 589861, 0, 14, 655397, 0, 15, 720933, 0, 15, 786469, 0, 15, 131110, 0, 11, 196646, 0, 11, 262182, 0, 11, 327718, 0, 12, 393254, 0, 13, 458790, 0, 13, 524326, 0, 13, 589862, 0, 14, 655398, 0, 15, 720934, 0, 15, 786470, 0, 15, 131111, 0, 11, 196647, 0, 11, 262183, 0, 11, 327719, 0, 12, 393255, 0, 13, 458791, 0, 13, 524327, 0, 13, 589863, 0, 14, 655399, 0, 15, 720935, 0, 15, 786471, 0, 15)
+layer_1/name = "Mid"
+layer_1/tile_data = PackedInt32Array(131093, 0, 1, 262165, 0, 0, 655381, 0, 0, 786453, 0, 1, 131094, 0, 1, 262166, 0, 0, 655382, 0, 0, 786454, 0, 1, 131095, 0, 1, 262167, 0, 0, 655383, 0, 0, 786455, 0, 1, 131096, 0, 1, 262168, 0, 0, 655384, 0, 0, 786456, 0, 1, 131097, 0, 1, 262169, 0, 0, 655385, 0, 0, 786457, 0, 1, 131098, 0, 1, 262170, 0, 0, 655386, 0, 0, 786458, 0, 1, 131099, 0, 1, 262171, 0, 0, 655387, 0, 0, 786459, 0, 1, 131100, 0, 1, 262172, 0, 0, 655388, 0, 0, 786460, 0, 1, 131101, 0, 1, 262173, 0, 0, 655389, 0, 0, 786461, 0, 1, 131102, 0, 1, 262174, 0, 0, 655390, 0, 0, 786462, 0, 1, 131103, 0, 1, 262175, 0, 0, 655391, 0, 0, 786463, 0, 1, 131104, 0, 1, 262176, 0, 0, 655392, 0, 0, 786464, 0, 1, 131105, 0, 1, 262177, 0, 0, 655393, 0, 0, 786465, 0, 1, 131106, 0, 1, 262178, 0, 0, 655394, 0, 0, 786466, 0, 1, 131107, 0, 1, 262179, 0, 0, 655395, 0, 0, 786467, 0, 1, 131108, 0, 1, 262180, 0, 0, 655396, 0, 0, 786468, 0, 1, 131109, 0, 1, 262181, 0, 0, 655397, 0, 0, 786469, 0, 1, 131110, 0, 1, 262182, 0, 0, 655398, 0, 0, 786470, 0, 1, 131111, 0, 1, 262183, 0, 0, 655399, 0, 0, 786471, 0, 1)
+
+[node name="Player" parent="." unique_id=1376216470 instance=ExtResource("10_00hpi")]
+position = Vector2(353, 63)
+show_hud = false
+
+[node name="Main" type="Sprite2D" parent="." unique_id=175275417]
+position = Vector2(487.99997, 120)
+scale = Vector2(0.18851352, 0.094791666)
+texture = ExtResource("12_hbvtp")
+
+[node name="Coins" type="Node" parent="." unique_id=1778514289]
+
+[node name="coin6" parent="Coins" unique_id=1240044219 instance=ExtResource("13_8i0b8")]
+position = Vector2(567, 56)
+script = ExtResource("14_3vv5q")
+
+[node name="coin12" parent="Coins" unique_id=336537654 instance=ExtResource("13_8i0b8")]
+position = Vector2(600, 56)
+script = ExtResource("14_3vv5q")
+
+[node name="coin14" parent="Coins" unique_id=248208641 instance=ExtResource("13_8i0b8")]
+position = Vector2(377, 56)
+script = ExtResource("14_3vv5q")
+
+[node name="coin7" parent="Coins" unique_id=1704666755 instance=ExtResource("13_8i0b8")]
+position = Vector2(536, 56)
+script = ExtResource("14_3vv5q")
+
+[node name="coin8" parent="Coins" unique_id=1896813986 instance=ExtResource("13_8i0b8")]
+position = Vector2(504, 56)
+script = ExtResource("14_3vv5q")
+
+[node name="coin9" parent="Coins" unique_id=565446215 instance=ExtResource("13_8i0b8")]
+position = Vector2(471, 56)
+script = ExtResource("14_3vv5q")
+
+[node name="coin10" parent="Coins" unique_id=1263163375 instance=ExtResource("13_8i0b8")]
+position = Vector2(439, 56)
+script = ExtResource("14_3vv5q")
+
+[node name="coin11" parent="Coins" unique_id=1744465246 instance=ExtResource("13_8i0b8")]
+position = Vector2(408, 56)
+script = ExtResource("14_3vv5q")
+
+[node name="coin13" parent="Coins" unique_id=1944200629 instance=ExtResource("13_8i0b8")]
+position = Vector2(567, 184)
+script = ExtResource("14_3vv5q")
+
+[node name="coin15" parent="Coins" unique_id=513369034 instance=ExtResource("13_8i0b8")]
+position = Vector2(600, 184)
+script = ExtResource("14_3vv5q")
+
+[node name="coin16" parent="Coins" unique_id=152179539 instance=ExtResource("13_8i0b8")]
+position = Vector2(377, 184)
+script = ExtResource("14_3vv5q")
+
+[node name="coin17" parent="Coins" unique_id=778035328 instance=ExtResource("13_8i0b8")]
+position = Vector2(536, 184)
+script = ExtResource("14_3vv5q")
+
+[node name="coin18" parent="Coins" unique_id=882515697 instance=ExtResource("13_8i0b8")]
+position = Vector2(504, 184)
+script = ExtResource("14_3vv5q")
+
+[node name="coin19" parent="Coins" unique_id=337754197 instance=ExtResource("13_8i0b8")]
+position = Vector2(471, 184)
+script = ExtResource("14_3vv5q")
+
+[node name="coin20" parent="Coins" unique_id=1913467053 instance=ExtResource("13_8i0b8")]
+position = Vector2(439, 184)
+script = ExtResource("14_3vv5q")
+
+[node name="coin21" parent="Coins" unique_id=245811597 instance=ExtResource("13_8i0b8")]
+position = Vector2(408, 184)
+script = ExtResource("14_3vv5q")
+
+[node name="Teleports" type="Node" parent="." unique_id=321966636]
+
+[node name="Teleport" parent="Teleports" unique_id=1951236104 instance=ExtResource("15_3vv5q")]
+pos = Vector2(341, 186)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Teleports/Teleport" unique_id=1697222764]
+position = Vector2(628.5, 55)
+shape = SubResource("RectangleShape2D_n10dd")
+
+[node name="Teleport2" parent="Teleports" unique_id=1484591 instance=ExtResource("15_3vv5q")]
+pos = Vector2(344, 57)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Teleports/Teleport2" unique_id=901636893]
+position = Vector2(628, 185)
+shape = SubResource("RectangleShape2D_n10dd")
+
+[node name="mur" type="StaticBody2D" parent="." unique_id=1946264891]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="mur" unique_id=608987254]
+position = Vector2(340, 111)
+shape = SubResource("WorldBoundaryShape2D_3vv5q")
+
+[connection signal="pressed" from="buttons/level1" to="." method="_on_level_1_pressed"]
+[connection signal="pressed" from="buttons/level1" to="." method="_on_level_5_pressed"]
+[connection signal="pressed" from="buttons/level2" to="." method="_on_level_2_pressed"]
+[connection signal="pressed" from="buttons/level2" to="." method="_on_level_4_pressed"]
+[connection signal="pressed" from="buttons/level3" to="." method="_on_dlevel_3_pressed"]
+[connection signal="pressed" from="buttons/level3" to="." method="_on__pressed"]
+[connection signal="pressed" from="buttons/level3" to="." method="_on_level_2_pressed"]
+[connection signal="pressed" from="buttons/level3" to="." method="_on_level_3_pressed"]
+[connection signal="pressed" from="buttons/level4" to="." method="_on__pressed"]
+[connection signal="pressed" from="buttons/level4" to="." method="_on_level_1_pressed"]
+[connection signal="pressed" from="buttons/level4" to="." method="_on_level_4_pressed"]
+[connection signal="pressed" from="buttons/level5" to="." method="_on_level_3_pressed"]
+[connection signal="pressed" from="buttons/level5" to="." method="_on_level_5_pressed"]
+[connection signal="pressed" from="buttons/Back" to="." method="_on_back_pressed"]

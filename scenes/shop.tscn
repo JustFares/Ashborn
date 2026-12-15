@@ -1,0 +1,187 @@
+[gd_scene format=3 uid="uid://dxl103y1ho3u"]
+
+[ext_resource type="Script" uid="uid://bq6blpt1bb36a" path="res://scripts/shop.gd" id="1_xfvoa"]
+[ext_resource type="Texture2D" uid="uid://dj4egacr8sdqm" path="res://assets/sprites/shop/shop_exterior.png" id="2_1l46r"]
+[ext_resource type="Texture2D" uid="uid://dtxdkyhvxlilt" path="res://assets/sprites/shop/shop_interior.png" id="3_1l46r"]
+[ext_resource type="Texture2D" uid="uid://b2m4y18h3g3ar" path="res://assets/sprites/shop/take.png" id="4_2fc2m"]
+[ext_resource type="Texture2D" uid="uid://bmn0s3wmyt3n2" path="res://assets/sprites/shop/panneau.png" id="4_24it5"]
+[ext_resource type="Texture2D" uid="uid://itr74xb708h8" path="res://assets/sprites/shop/are.png" id="5_8r1wq"]
+[ext_resource type="Texture2D" uid="uid://bc8jg2m0xcu6p" path="res://assets/sprites/shop/potion.png" id="6_8r1wq"]
+[ext_resource type="Script" uid="uid://d2g5dfucq0cup" path="res://scripts/ShopItem.gd" id="6_44xle"]
+[ext_resource type="Texture2D" uid="uid://bf6nwg33qwkas" path="res://assets/sprites/shop/potion_hover.png" id="7_1v8qu"]
+[ext_resource type="Texture2D" uid="uid://bw1kknjn46x2g" path="res://assets/sprites/weapon/weapon_3.png" id="7_y6sft"]
+[ext_resource type="Texture2D" uid="uid://b4ohfob47pfcl" path="res://assets/sprites/shop/armor.png" id="8_m4ofw"]
+[ext_resource type="Texture2D" uid="uid://wnvvoq5ubwfe" path="res://assets/sprites/shop/weapon_hover.png" id="9_44xle"]
+[ext_resource type="Texture2D" uid="uid://cygm14lpwh1w7" path="res://assets/sprites/shop/armor_hover.png" id="11_24it5"]
+[ext_resource type="Script" uid="uid://wlabtyvoo1jl" path="res://glow_light.gd" id="14_7mqwv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_032fp"]
+size = Vector2(59, 28)
+
+[node name="Shop" type="Node2D" unique_id=448595549]
+process_mode = 3
+script = ExtResource("1_xfvoa")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2045959933]
+position = Vector2(361, 137)
+texture = ExtResource("2_1l46r")
+
+[node name="InteractionZone" type="Area2D" parent="." unique_id=95428196]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionZone" unique_id=106514340]
+position = Vector2(337.5, 143)
+shape = SubResource("RectangleShape2D_032fp")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1196923244]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=1471940714]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ShopBackground" type="TextureRect" parent="CanvasLayer/Control" unique_id=280712224]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -310.5
+offset_top = -238.5
+offset_right = 310.5
+offset_bottom = 238.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_1l46r")
+
+[node name="BalancePanel" type="TextureRect" parent="CanvasLayer/Control" unique_id=1480800468]
+layout_mode = 0
+offset_left = 638.0
+offset_top = 177.0
+offset_right = 813.0
+offset_bottom = 264.0
+texture = ExtResource("4_24it5")
+
+[node name="CoinsLabel" type="Label" parent="CanvasLayer/Control/BalancePanel" unique_id=83582398]
+layout_mode = 0
+offset_left = 53.0
+offset_top = 12.0
+offset_right = 127.0
+offset_bottom = 61.0
+text = "Balance : 
+300 🪙"
+horizontal_alignment = 1
+
+[node name="ExitButton" type="TextureButton" parent="CanvasLayer/Control" unique_id=1079696516]
+layout_mode = 0
+offset_left = 269.0
+offset_top = 39.0
+offset_right = 336.0
+offset_bottom = 104.0
+scale = Vector2(3.5, 3.5)
+texture_normal = ExtResource("4_2fc2m")
+texture_pressed = ExtResource("5_8r1wq")
+texture_hover = ExtResource("5_8r1wq")
+
+[node name="PotionItem" type="Control" parent="CanvasLayer/Control" unique_id=691375758]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("6_44xle")
+price = 5
+
+[node name="Potion" type="TextureButton" parent="CanvasLayer/Control/PotionItem" unique_id=683455443]
+layout_mode = 0
+offset_left = 504.0
+offset_top = 115.0
+offset_right = 769.0
+offset_bottom = 435.0
+scale = Vector2(0.45, 0.45)
+focus_neighbor_bottom = NodePath("../../WeaponItem/Weapon")
+texture_normal = ExtResource("6_8r1wq")
+texture_hover = ExtResource("7_1v8qu")
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/PotionItem" unique_id=736808268]
+layout_mode = 0
+offset_left = 507.0
+offset_top = 65.0
+offset_right = 621.0
+offset_bottom = 114.0
+text = "Healing potion
+5 🪙"
+horizontal_alignment = 1
+
+[node name="ArmorItem" type="Control" parent="CanvasLayer/Control" unique_id=1665788196]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("6_44xle")
+price = 50
+
+[node name="Armor" type="TextureButton" parent="CanvasLayer/Control/ArmorItem" unique_id=1339682336]
+layout_mode = 0
+offset_left = 572.00006
+offset_top = 239.00002
+offset_right = 596.00006
+offset_bottom = 265.0
+scale = Vector2(10, 10)
+focus_neighbor_left = NodePath("../../WeaponItem/Weapon")
+focus_neighbor_top = NodePath("../../PotionItem/Potion")
+texture_normal = ExtResource("8_m4ofw")
+texture_hover = ExtResource("11_24it5")
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/ArmorItem" unique_id=272769318]
+layout_mode = 0
+offset_left = 630.0
+offset_top = 484.0
+offset_right = 766.0
+offset_bottom = 533.0
+text = "Brand new armor
+50 🪙"
+horizontal_alignment = 1
+
+[node name="WeaponItem" type="Control" parent="CanvasLayer/Control" unique_id=1338172447]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("6_44xle")
+price = 25
+
+[node name="Weapon" type="TextureButton" parent="CanvasLayer/Control/WeaponItem" unique_id=2145043227]
+layout_mode = 0
+offset_left = 284.0
+offset_top = 252.0
+offset_right = 309.0
+offset_bottom = 274.0
+scale = Vector2(12, 12)
+focus_neighbor_top = NodePath("../../PotionItem/Potion")
+focus_neighbor_right = NodePath("../../ArmorItem/Armor")
+texture_normal = ExtResource("7_y6sft")
+texture_hover = ExtResource("9_44xle")
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/WeaponItem" unique_id=1257978105]
+layout_mode = 0
+offset_left = 363.0
+offset_top = 484.0
+offset_right = 499.0
+offset_bottom = 533.0
+text = "Brand new sword
+30 🪙"
+horizontal_alignment = 1
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=556224254]
+position = Vector2(335, 135)
+script = ExtResource("14_7mqwv")
+light_color = Color(1, 0.8509804, 0.54901963, 1)
+
+[connection signal="body_entered" from="InteractionZone" to="." method="_on_interaction_zone_body_entered"]
+[connection signal="body_exited" from="InteractionZone" to="." method="_on_interaction_zone_body_exited"]
+[connection signal="pressed" from="CanvasLayer/Control/ExitButton" to="." method="_on_exit_button_pressed"]
+[connection signal="pressed" from="CanvasLayer/Control/PotionItem/Potion" to="." method="_on_potion_pressed"]
+[connection signal="pressed" from="CanvasLayer/Control/ArmorItem/Armor" to="." method="_on_armor_pressed"]
+[connection signal="pressed" from="CanvasLayer/Control/WeaponItem/Weapon" to="." method="_on_weapon_pressed"]

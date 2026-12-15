@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cv0kpxr065fps"]
+
+[ext_resource type="Script" uid="uid://cgecuavvafa6e" path="res://scripts/zone_warning.gd" id="1_di6uk"]
+
+[node name="ZoneWarning" type="Node2D" unique_id=1885158075]
+script = ExtResource("1_di6uk")

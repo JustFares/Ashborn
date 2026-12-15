@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://cveukr0fuhjfh"]
+
+[ext_resource type="Script" uid="uid://cbepdvawe6cgy" path="res://scripts/teleport.gd" id="1_w4hbs"]
+
+[node name="Teleport" type="Area2D" unique_id=1951236104]
+collision_mask = 2
+script = ExtResource("1_w4hbs")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

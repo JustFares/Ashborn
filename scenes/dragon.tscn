@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://41k6p8lt0b4w"]
+
+[ext_resource type="Script" uid="uid://vpavtol52lig" path="res://scripts/dragon.gd" id="1_5q8uj"]
+[ext_resource type="Texture2D" uid="uid://dtq0r3247kou8" path="res://assets/sprites/boss/Sprite-0005.png" id="1_vfigm"]
+[ext_resource type="AudioStream" uid="uid://k66w5j7fj63i" path="res://assets/music/boss/05 - Battle 1.wav" id="2_kcfnc"]
+[ext_resource type="Script" uid="uid://wlabtyvoo1jl" path="res://glow_light.gd" id="3_lmr38"]
+[ext_resource type="AudioStream" uid="uid://bejjhxgugcuxa" path="res://assets/music/boss/06 - Victory!.wav" id="3_y46cm"]
+[ext_resource type="Script" uid="uid://hwpvlitg4tgc" path="res://scripts/boss_health_bar.gd" id="5_y46cm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5q8uj"]
+atlas = ExtResource("1_vfigm")
+region = Rect2(0, 0, 126, 108)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmr38"]
+atlas = ExtResource("1_vfigm")
+region = Rect2(126, 0, 126, 108)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7fr0w"]
+atlas = ExtResource("1_vfigm")
+region = Rect2(252, 0, 126, 108)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kcfnc"]
+atlas = ExtResource("1_vfigm")
+region = Rect2(378, 0, 126, 108)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y46cm"]
+atlas = ExtResource("1_vfigm")
+region = Rect2(504, 0, 126, 108)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2yk6i"]
+atlas = ExtResource("1_vfigm")
+region = Rect2(630, 0, 126, 108)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fe7o6"]
+atlas = ExtResource("1_vfigm")
+region = Rect2(756, 0, 126, 108)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mn7pc"]
+atlas = ExtResource("1_vfigm")
+region = Rect2(882, 0, 126, 108)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kr2gv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5q8uj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lmr38")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7fr0w")
+}],
+"loop": false,
+"name": &"attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kcfnc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y46cm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2yk6i")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fe7o6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mn7pc")
+}],
+"loop": true,
+"name": &"rest",
+"speed": 2.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_el11r"]
+size = Vector2(100, 46)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5q8uj"]
+
+[node name="Dragon" type="Node2D" unique_id=1198895073]
+script = ExtResource("1_5q8uj")
+boss_music = ExtResource("2_kcfnc")
+victory_music = ExtResource("3_y46cm")
+max_health = 80
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2113422389]
+sprite_frames = SubResource("SpriteFrames_kr2gv")
+animation = &"idle"
+frame = 1
+frame_progress = 0.48804316
+
+[node name="hurtbox" type="Area2D" parent="." unique_id=956410197]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hurtbox" unique_id=525305913]
+position = Vector2(-13, 20)
+shape = SubResource("RectangleShape2D_el11r")
+
+[node name="Muzzle" type="Marker2D" parent="." unique_id=1852002696]
+position = Vector2(-47, 29)
+
+[node name="ArenaLeft" type="Marker2D" parent="." unique_id=870504859]
+position = Vector2(28, -21)
+
+[node name="ArenaRight" type="Marker2D" parent="." unique_id=643196915]
+position = Vector2(-6, -28)
+
+[node name="SkyPoint" type="Marker2D" parent="." unique_id=1582523184]
+position = Vector2(-66, -29)
+
+[node name="IntroTrigger" type="Area2D" parent="." unique_id=493570725]
+position = Vector2(-34, -42)
+collision_layer = 0
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="IntroTrigger" unique_id=1025013892]
+shape = SubResource("RectangleShape2D_5q8uj")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=531415075]
+
+[node name="HealthBar" type="ProgressBar" parent="UI" unique_id=695549918]
+custom_minimum_size = Vector2(400, 16)
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -27.0
+offset_right = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+show_percentage = false
+script = ExtResource("5_y46cm")
+boss_name = "The guardian"
+
+[node name="DialogueBox" type="PanelContainer" parent="UI" unique_id=442769022]
+custom_minimum_size = Vector2(0, 120)
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="DialogueLabel" type="Label" parent="UI/DialogueBox" unique_id=488546850]
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="RestPoint" type="Marker2D" parent="." unique_id=1211336346]
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=511470174]
+position = Vector2(-17, 15)
+script = ExtResource("3_lmr38")
+light_color = Color(1, 0.2, 0.2, 1)
+light_energy = 1.0
+radius_px = 100.0

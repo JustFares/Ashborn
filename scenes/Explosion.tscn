@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://xcexq7jw0vwr"]
+
+[ext_resource type="Script" uid="uid://b516mvednyvdq" path="res://scripts/hazard.gd" id="1_nhxoo"]
+[ext_resource type="Texture2D" uid="uid://3l8unocoiykc" path="res://assets/sprites/castle/boss/effects/BK_parry-Sheets.png" id="2_i4n8h"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rux61"]
+atlas = ExtResource("2_i4n8h")
+region = Rect2(630, 0, 315, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iutap"]
+atlas = ExtResource("2_i4n8h")
+region = Rect2(945, 0, 315, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jrpcv"]
+atlas = ExtResource("2_i4n8h")
+region = Rect2(1260, 0, 315, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s4321"]
+atlas = ExtResource("2_i4n8h")
+region = Rect2(1575, 0, 315, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f8d5i"]
+atlas = ExtResource("2_i4n8h")
+region = Rect2(1890, 0, 315, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s33d2"]
+atlas = ExtResource("2_i4n8h")
+region = Rect2(2205, 0, 315, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qjsk2"]
+atlas = ExtResource("2_i4n8h")
+region = Rect2(2520, 0, 315, 256)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_to5er"]
+atlas = ExtResource("2_i4n8h")
+region = Rect2(2835, 0, 315, 256)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sda5i"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rux61")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iutap")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jrpcv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s4321")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f8d5i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s33d2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qjsk2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_to5er")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_vdc32"]
+radius = 40.0
+
+[node name="Explosion" type="Area2D" unique_id=1702241080]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_nhxoo")
+damage_from_frame = 3
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1222353542]
+position = Vector2(-221, -211)
+sprite_frames = SubResource("SpriteFrames_sda5i")
+frame = 7
+frame_progress = 1.0
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=389859777]
+shape = SubResource("CircleShape2D_vdc32")

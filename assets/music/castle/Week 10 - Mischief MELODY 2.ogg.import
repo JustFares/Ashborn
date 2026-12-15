@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://oiq8c68p5x4t"
+path="res://.godot/imported/Week 10 - Mischief MELODY 2.ogg-006e3f5d96a4bccedec1d11e30ad32fb.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/castle/Week 10 - Mischief MELODY 2.ogg"
+dest_files=["res://.godot/imported/Week 10 - Mischief MELODY 2.ogg-006e3f5d96a4bccedec1d11e30ad32fb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

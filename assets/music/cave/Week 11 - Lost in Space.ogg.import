@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://vcf5p561hbju"
+path="res://.godot/imported/Week 11 - Lost in Space.ogg-498d22971a0819f84d465417d52db454.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/cave/Week 11 - Lost in Space.ogg"
+dest_files=["res://.godot/imported/Week 11 - Lost in Space.ogg-498d22971a0819f84d465417d52db454.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

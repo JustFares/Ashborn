@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b8whjoib606aj"]
+
+[ext_resource type="Script" uid="uid://ducrrtd61iqjf" path="res://scripts/stalactite.gd" id="1_vqrpp"]
+[ext_resource type="Texture2D" uid="uid://7ejjm3hnakey" path="res://assets/sprites/traps/Sprite-0004.png" id="2_bgh4o"]
+
+[node name="stalactite" type="Node2D" unique_id=1878520311]
+script = ExtResource("1_vqrpp")
+warning_time = 0.3
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=139528340]
+texture = ExtResource("2_bgh4o")
+
+[node name="TriggerZone" type="Area2D" parent="." unique_id=1967886497]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TriggerZone" unique_id=1591233727]
+
+[node name="Hazard" type="Area2D" parent="." unique_id=1910219441]
+collision_layer = 0
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazard" unique_id=990135736]

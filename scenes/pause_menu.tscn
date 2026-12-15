@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bhm5lilxjf27b"]
+
+[ext_resource type="PackedScene" uid="uid://upkc5hqe4aa7" path="res://scenes/pause_menuv_2.tscn" id="1_n87rw"]
+
+[node name="pause_menu" type="Node" unique_id=856006354]
+
+[node name="Pause_menuv2" parent="." unique_id=1754783365 instance=ExtResource("1_n87rw")]

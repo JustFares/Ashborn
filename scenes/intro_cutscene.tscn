@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bro2cqeq6o8p6"]
+
+[ext_resource type="Script" uid="uid://d1lk6m0rw0qt1" path="res://scripts/intro_cutscene.gd" id="1_juow0"]
+[ext_resource type="FontFile" uid="uid://cqxhs7fs5biid" path="res://assets/fonts/PixelOperator8.ttf" id="1_vuduy"]
+[ext_resource type="Texture2D" uid="uid://dasnkkg5av21n" path="res://assets/Nouveau dossier/Sprite-0008.png" id="2_wifpd"]
+[ext_resource type="Texture2D" uid="uid://cktqe0nw3gffq" path="res://assets/Nouveau dossier/Sprite-0009.png" id="3_dw6o5"]
+
+[node name="IntroCutscene" type="Control" unique_id=1465504011]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_juow0")
+key_normal = ExtResource("2_wifpd")
+key_pressed = ExtResource("3_dw6o5")
+
+[node name="Background" type="ColorRect" parent="." unique_id=78899755]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="StoryText" type="Label" parent="." unique_id=338062602]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_vuduy")
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="KeyPrompt" type="TextureRect" parent="." unique_id=691303076]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0

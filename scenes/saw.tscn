@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://bccjf76x7tkaa"]
+
+[ext_resource type="Script" uid="uid://ci2n7e86tmgsf" path="res://scripts/saw.gd" id="1_k45r4"]
+[ext_resource type="Texture2D" uid="uid://3h274xjylct4" path="res://assets/sprites/traps/Suriken.png" id="2_kprxg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_846d5"]
+atlas = ExtResource("2_kprxg")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_161w5"]
+atlas = ExtResource("2_kprxg")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cxxip"]
+atlas = ExtResource("2_kprxg")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iw68n"]
+atlas = ExtResource("2_kprxg")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_878ni"]
+atlas = ExtResource("2_kprxg")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hi3xb"]
+atlas = ExtResource("2_kprxg")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_578c5"]
+atlas = ExtResource("2_kprxg")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8rkwr"]
+atlas = ExtResource("2_kprxg")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6l4vh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_846d5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_161w5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cxxip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iw68n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_878ni")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hi3xb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_578c5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8rkwr")
+}],
+"loop": true,
+"name": &"spin",
+"speed": 50.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_5sbp7"]
+radius = 14.89842
+
+[node name="Saw" type="Area2D" unique_id=980743144]
+z_index = -20
+scale = Vector2(2.215, 2.215)
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_k45r4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=275479803]
+sprite_frames = SubResource("SpriteFrames_6l4vh")
+animation = &"spin"
+autoplay = "spin"
+frame_progress = 0.87457836
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1306324331]
+shape = SubResource("CircleShape2D_5sbp7")

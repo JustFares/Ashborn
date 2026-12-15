@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://gidtxvkamoxm"]
+
+[ext_resource type="Script" uid="uid://dgtfnv5frjdy4" path="res://scripts/crumble_tile.gd" id="1_kn7tt"]
+[ext_resource type="Texture2D" uid="uid://ums47fpynbhu" path="res://assets/sprites/world_tileset.png" id="2_tk6mo"]
+
+[node name="CrumbleTilecave" type="StaticBody2D" unique_id=1693524186 groups=["stalactite"]]
+collision_mask = 3
+script = ExtResource("1_kn7tt")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1475965094]
+texture = ExtResource("2_tk6mo")
+region_enabled = true
+region_rect = Rect2(128, 16, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1859266879]
+
+[node name="StepSensor" type="Area2D" parent="." unique_id=794024111]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StepSensor" unique_id=79444759]

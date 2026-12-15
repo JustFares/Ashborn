@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://1oooed2msyc"]
+
+[ext_resource type="Script" uid="uid://mm5amttxyeql" path="res://scenes/adam_rock.gd" id="1_0ndc1"]
+[ext_resource type="Texture2D" uid="uid://bprpjpgrlbbym" path="res://assets/Nouveau dossier/Sprite-000.png" id="1_ae3na"]
+[ext_resource type="FontFile" uid="uid://gjcrj08hdj1y" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_0ndc1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0ndc1"]
+size = Vector2(28, 6.0000076)
+
+[node name="Adam" type="Area2D" unique_id=129920474]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_0ndc1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=870899558]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_ae3na")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1811166223]
+shape = SubResource("RectangleShape2D_0ndc1")
+
+[node name="InteractPrompt" type="Label" parent="." unique_id=863051428]
+offset_left = 3319.0
+offset_top = -68.0
+offset_right = 3388.0
+offset_bottom = -35.0
+scale = Vector2(0.2, 0.2)
+theme_override_fonts/font = ExtResource("2_0ndc1")
+theme_override_font_sizes/font_size = 24
+text = "[E/△]"
+horizontal_alignment = 1

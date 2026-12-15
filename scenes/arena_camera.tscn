@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b6thld0k2p7vl"]
+
+[ext_resource type="Script" uid="uid://c8ror0dbojq4r" path="res://scripts/arena_camera.gd" id="1_bpg2d"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mk884"]
+size = Vector2(617, 286)
+
+[node name="ArenaCamera" type="Area2D" unique_id=297368831]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_bpg2d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=617618027]
+shape = SubResource("RectangleShape2D_mk884")
+
+[node name="FixedCamera" type="Camera2D" parent="." unique_id=781195768]
+enabled = false

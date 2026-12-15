@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://blpssucrwx52l"]
+
+[ext_resource type="Script" uid="uid://blb8iurj44r3l" path="res://scripts/fire_trap.gd" id="1_6dvj4"]
+[ext_resource type="Texture2D" uid="uid://cy2dao80h3ej" path="res://assets/sprites/traps/Fire Trap - Level 3.png" id="2_ehxbr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0b03g"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(0, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ld51v"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(32, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5kh4j"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(64, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hs63w"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(96, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o815e"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(128, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7yu6c"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(160, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ntbpo"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(192, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2vrld"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(224, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pmi2j"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(256, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_inrhm"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(288, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t76jn"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(320, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dv46s"]
+atlas = ExtResource("2_ehxbr")
+region = Rect2(352, 0, 32, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o32ps"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0b03g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ld51v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5kh4j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hs63w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o815e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7yu6c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ntbpo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2vrld")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pmi2j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_inrhm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t76jn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dv46s")
+}],
+"loop": false,
+"name": &"default",
+"speed": 7.0
+}]
+
+[node name="FireTrap" type="Node2D" unique_id=532665891]
+script = ExtResource("1_6dvj4")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2120961748]
+sprite_frames = SubResource("SpriteFrames_o32ps")
+frame = 11
+frame_progress = 1.0
+
+[node name="Hazard" type="Area2D" parent="." unique_id=2064365573]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazard" unique_id=1150971643]

@@ -1,0 +1,140 @@
+[gd_scene format=3 uid="uid://d1yx40jo3qsm5"]
+
+[ext_resource type="Script" uid="uid://bthrjx8wam05n" path="res://scripts/jumper.gd" id="1_qi757"]
+[ext_resource type="Texture2D" uid="uid://dtrnuxuwvodjw" path="res://assets/sprites/jumper/Jumper.png" id="2_1spwc"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pa2l1"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(0, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bphau"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(24, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vltef"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(48, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fbh7e"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(96, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yfefq"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(120, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7gf3g"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(144, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c7bee"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(168, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_84f7n"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(96, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sda5i"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(120, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vdc32"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(144, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h25np"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(168, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hdf4k"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(72, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_st8c5"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(192, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8cupd"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(216, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s7gb0"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(240, 0, 24, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ecx2d"]
+atlas = ExtResource("2_1spwc")
+region = Rect2(264, 0, 24, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_myb4m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pa2l1")
+}, {
+"duration": 0.9,
+"texture": SubResource("AtlasTexture_bphau")
+}, {
+"duration": 0.7,
+"texture": SubResource("AtlasTexture_vltef")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_fbh7e")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_yfefq")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_7gf3g")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_c7bee")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_84f7n")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_sda5i")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_vdc32")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_h25np")
+}, {
+"duration": 0.5,
+"texture": SubResource("AtlasTexture_hdf4k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_st8c5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8cupd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s7gb0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ecx2d")
+}],
+"loop": false,
+"name": &"bounce",
+"speed": 7.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1jxx5"]
+size = Vector2(21, 3)
+
+[node name="jumper" type="Area2D" unique_id=333844249]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_qi757")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=223529480]
+sprite_frames = SubResource("SpriteFrames_myb4m")
+animation = &"bounce"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=127024930]
+position = Vector2(1.5, 6.5)
+shape = SubResource("RectangleShape2D_1jxx5")

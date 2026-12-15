@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://ddaoq2qd6633p"]
+
+[ext_resource type="Texture2D" uid="uid://1gxkm7kbe6ot" path="res://assets/sprites/boss/Sprite-0007.png" id="1_8jokm"]
+
+[node name="Warning" type="Sprite2D" unique_id=1530992499]
+texture = ExtResource("1_8jokm")

@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://xtrasj8kgmk6"]
+
+[ext_resource type="Script" uid="uid://h4koldj0nwrt" path="res://scripts/fan.gd" id="1_ib1wi"]
+[ext_resource type="Texture2D" uid="uid://bcsh4qtxpdhx0" path="res://assets/sprites/jumper/Fan.png" id="2_h3fxe"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_05mpp"]
+atlas = ExtResource("2_h3fxe")
+region = Rect2(0, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_01qld"]
+atlas = ExtResource("2_h3fxe")
+region = Rect2(32, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4wrgw"]
+atlas = ExtResource("2_h3fxe")
+region = Rect2(64, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b17ye"]
+atlas = ExtResource("2_h3fxe")
+region = Rect2(96, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nu1et"]
+atlas = ExtResource("2_h3fxe")
+region = Rect2(128, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_y4shf"]
+atlas = ExtResource("2_h3fxe")
+region = Rect2(160, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ccgpo"]
+atlas = ExtResource("2_h3fxe")
+region = Rect2(192, 0, 32, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_krpdk"]
+atlas = ExtResource("2_h3fxe")
+region = Rect2(224, 0, 32, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k2qem"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_05mpp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_01qld")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4wrgw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b17ye")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nu1et")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_y4shf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ccgpo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_krpdk")
+}],
+"loop": true,
+"name": &"spin",
+"speed": 36.0
+}]
+
+[node name="Fan" type="Area2D" unique_id=1728351288]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_ib1wi")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=936381116]
+sprite_frames = SubResource("SpriteFrames_k2qem")
+animation = &"spin"
+frame_progress = 0.39430243
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1255677990]

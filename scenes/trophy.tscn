@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://mdrruqa3w6nk"]
+
+[ext_resource type="Script" uid="uid://x0xjvqh1tuul" path="res://scripts/trophy.gd" id="1_nxsgq"]
+[ext_resource type="Texture2D" uid="uid://cjnt1ebyi5wiu" path="res://assets/sprites/boss/Sprite-0008.png" id="2_dhcmp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jajkd"]
+
+[node name="Trophy" type="Area2D" unique_id=1771582822]
+collision_layer = 0
+collision_mask = 3
+script = ExtResource("1_nxsgq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1777667911]
+position = Vector2(-2, 0)
+shape = SubResource("RectangleShape2D_jajkd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=999045648]
+texture = ExtResource("2_dhcmp")

@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://d3v0k41vmy700"]
+
+[ext_resource type="Texture2D" uid="uid://ce6j5tlhsvbg8" path="res://assets/sprites/boss/Sprite-0005-Sheet.png" id="1_05g0e"]
+[ext_resource type="Script" uid="uid://pibgfwlaknx6" path="res://scripts/wings_effect.gd" id="1_jyde2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_05g0e"]
+atlas = ExtResource("1_05g0e")
+region = Rect2(0, 0, 88, 59)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7bqj1"]
+atlas = ExtResource("1_05g0e")
+region = Rect2(88, 0, 88, 59)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8hmof"]
+atlas = ExtResource("1_05g0e")
+region = Rect2(176, 0, 88, 59)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_05g0e"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_05g0e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7bqj1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8hmof")
+}],
+"loop": false,
+"name": &"flap",
+"speed": 10.0
+}]
+
+[node name="DoubleJumpWings" type="AnimatedSprite2D" unique_id=284642690]
+z_index = -1
+sprite_frames = SubResource("SpriteFrames_05g0e")
+animation = &"flap"
+script = ExtResource("1_jyde2")

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c1klrxuqmtki0"
+path="res://.godot/imported/17 - Decisive Battle 2 - The Calamity.wav-761d46b35a1642520002b68e513fa2c2.sample"
+
+[deps]
+
+source_file="res://assets/music/boss/17 - Decisive Battle 2 - The Calamity.wav"
+dest_files=["res://.godot/imported/17 - Decisive Battle 2 - The Calamity.wav-761d46b35a1642520002b68e513fa2c2.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

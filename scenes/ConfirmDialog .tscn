@@ -1,0 +1,100 @@
+[gd_scene format=3 uid="uid://c08ul0squdx1s"]
+
+[ext_resource type="Script" uid="uid://biyw8iroacp6h" path="res://scripts/confirm_dialog_.gd" id="1_mos7b"]
+[ext_resource type="Texture2D" uid="uid://7kidobktwco" path="res://assets/UI/Buttons/Sprite-1.png" id="2_vm6lx"]
+[ext_resource type="FontFile" uid="uid://gjcrj08hdj1y" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="3_q22x8"]
+[ext_resource type="Texture2D" uid="uid://bqciqb0qjybai" path="res://assets/UI/Buttons/Sprite-0027.png" id="4_wripm"]
+[ext_resource type="Texture2D" uid="uid://cqu5valy0tj3y" path="res://assets/UI/Buttons/Sprite-00.png" id="5_k4ghi"]
+[ext_resource type="Texture2D" uid="uid://cpbs5iaoos4wr" path="res://assets/UI/Buttons/Sprite-0028.png" id="6_fgram"]
+
+[node name="ConfirmDialog" type="Control" unique_id=600386758 node_paths=PackedStringArray("yes_button", "back_button")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_mos7b")
+yes_button = NodePath("Book/YesButton")
+back_button = NodePath("Book/BackButton")
+
+[node name="Dim" type="ColorRect" parent="." unique_id=1150984652]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.6)
+
+[node name="Book" type="TextureRect" parent="." unique_id=396949392]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_vm6lx")
+
+[node name="Message" type="Label" parent="Book" unique_id=306102145]
+layout_mode = 0
+offset_left = 97.0
+offset_top = 184.0
+offset_right = 434.0
+offset_bottom = 257.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_q22x8")
+theme_override_font_sizes/font_size = 14
+text = "Your current progress will be lost. Are you sure you want to start a new game?"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="YesButton" type="TextureButton" parent="Book" unique_id=492728470]
+layout_mode = 0
+offset_left = 83.0
+offset_top = 316.0
+offset_right = 323.0
+offset_bottom = 364.0
+scale = Vector2(0.8, 0.8)
+texture_normal = ExtResource("4_wripm")
+texture_pressed = ExtResource("5_k4ghi")
+texture_hover = ExtResource("6_fgram")
+texture_focused = ExtResource("6_fgram")
+
+[node name="Label" type="Label" parent="Book/YesButton" unique_id=2009415965]
+layout_mode = 0
+offset_left = 44.999992
+offset_top = 16.250015
+offset_right = 205.0
+offset_bottom = 39.250015
+theme_override_fonts/font = ExtResource("3_q22x8")
+text = "YES? START"
+
+[node name="BackButton" type="TextureButton" parent="Book" unique_id=248975256]
+layout_mode = 0
+offset_left = 250.0
+offset_top = 316.0
+offset_right = 490.0
+offset_bottom = 364.0
+scale = Vector2(0.8, 0.8)
+texture_normal = ExtResource("4_wripm")
+texture_pressed = ExtResource("5_k4ghi")
+texture_hover = ExtResource("6_fgram")
+texture_focused = ExtResource("6_fgram")
+
+[node name="BackButton" type="Label" parent="Book/BackButton" unique_id=1477130541]
+layout_mode = 0
+offset_left = 76.250015
+offset_top = 15.000015
+offset_right = 172.25002
+offset_bottom = 31.000015
+theme_override_fonts/font = ExtResource("3_q22x8")
+text = "CANCEL"

@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://bs1duhx0ypjyc"]
+
+[ext_resource type="Script" uid="uid://b516mvednyvdq" path="res://scripts/hazard.gd" id="1_pwu0l"]
+[ext_resource type="Texture2D" uid="uid://difpkt2fr0hcf" path="res://assets/sprites/castle/boss/effects/Sprite-0023-Sheet.png" id="2_8nf8k"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pwu0l"]
+atlas = ExtResource("2_8nf8k")
+region = Rect2(1757, 0, 251, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8nf8k"]
+atlas = ExtResource("2_8nf8k")
+region = Rect2(1506, 0, 251, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ulmci"]
+atlas = ExtResource("2_8nf8k")
+region = Rect2(1255, 0, 251, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2yatt"]
+atlas = ExtResource("2_8nf8k")
+region = Rect2(1004, 0, 251, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnv7b"]
+atlas = ExtResource("2_8nf8k")
+region = Rect2(753, 0, 251, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mkib4"]
+atlas = ExtResource("2_8nf8k")
+region = Rect2(502, 0, 251, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_md74a"]
+atlas = ExtResource("2_8nf8k")
+region = Rect2(251, 0, 251, 80)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lk33x"]
+atlas = ExtResource("2_8nf8k")
+region = Rect2(0, 0, 251, 80)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_354f4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pwu0l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8nf8k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ulmci")
+}, {
+"duration": 1000.0,
+"texture": SubResource("AtlasTexture_2yatt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wnv7b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mkib4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_md74a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lk33x")
+}],
+"loop": false,
+"name": &"default",
+"speed": 19.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pwu0l"]
+radius = 14.0
+height = 132.0
+
+[node name="FireWave" type="Area2D" unique_id=463141576]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_pwu0l")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2055297575]
+position = Vector2(7.25, 0)
+scale = Vector2(0.94223106, 1)
+sprite_frames = SubResource("SpriteFrames_354f4")
+frame_progress = 0.659498
+offset = Vector2(0, -40)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=240605173]
+position = Vector2(-17, -15)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_pwu0l")

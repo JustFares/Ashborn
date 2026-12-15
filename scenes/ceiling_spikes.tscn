@@ -1,0 +1,128 @@
+[gd_scene format=3 uid="uid://xllw70jqyl46"]
+
+[ext_resource type="Script" uid="uid://cu0p27iprove" path="res://scripts/ceiling_spikes.gd" id="1_jyl60"]
+[ext_resource type="Texture2D" uid="uid://yeoosoumgi63" path="res://assets/sprites/traps/Ceiling Trap - Level 1.png" id="2_6e2aa"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qjypj"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(0, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u830x"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(64, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0k8ay"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(128, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tckk5"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(192, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_csffi"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(256, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lwqp3"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(320, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dwch1"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(384, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wx1d8"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(448, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ibch1"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(512, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ibues"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(576, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_swktb"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(640, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_05hjv"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(704, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j0w70"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(768, 0, 64, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g6kjb"]
+atlas = ExtResource("2_6e2aa")
+region = Rect2(832, 0, 64, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b6cpb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qjypj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u830x")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0k8ay")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tckk5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_csffi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lwqp3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dwch1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wx1d8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ibch1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ibues")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_swktb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_05hjv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j0w70")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g6kjb")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="CeilingSpikes" type="Node2D" unique_id=563902329]
+script = ExtResource("1_jyl60")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1853794106]
+sprite_frames = SubResource("SpriteFrames_b6cpb")
+
+[node name="TriggerZone" type="Area2D" parent="." unique_id=1187615037]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TriggerZone" unique_id=680249418]
+
+[node name="Hazard" type="Area2D" parent="." unique_id=2033517019]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazard" unique_id=2114457952]

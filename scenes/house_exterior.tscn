@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bnyu8g3cq0pcc"]
+
+[ext_resource type="Texture2D" uid="uid://bmbuxjclfmkqt" path="res://assets/sprites/vieux/exterior.png" id="1_naoiw"]
+[ext_resource type="Script" uid="uid://dxjmms7v702jm" path="res://scripts/porte.gd" id="2_dvvvx"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ca42v"]
+size = Vector2(12, 21)
+
+[node name="HouseExterior" type="Sprite2D" unique_id=1678487600]
+position = Vector2(90, 288)
+scale = Vector2(2, 2)
+texture = ExtResource("1_naoiw")
+
+[node name="PorteMaison" type="Area2D" parent="." unique_id=1128268434]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2_dvvvx")
+target_scene = "uid://d3hld1ti3my08"
+save_return_position = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PorteMaison" unique_id=584755928]
+position = Vector2(5, 19.5)
+shape = SubResource("RectangleShape2D_ca42v")

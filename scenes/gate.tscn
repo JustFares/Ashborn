@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ss0mwtfhhyos"]
+
+[ext_resource type="Script" uid="uid://ow45mynmhxxb" path="res://scripts/gate.gd" id="1_xwxio"]
+[ext_resource type="Texture2D" uid="uid://ds32ndpaeedyi" path="res://assets/sprites/boss/Sprite-0010.png" id="2_hudsw"]
+
+[node name="Gate" type="AnimatableBody2D" unique_id=1283697916]
+script = ExtResource("1_xwxio")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=737302749]
+texture = ExtResource("2_hudsw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=556341167]

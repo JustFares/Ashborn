@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://camjo2bhyplb6"]
+
+[ext_resource type="Script" uid="uid://d1deniuifcgk6" path="res://scripts/opening_credits.gd" id="1_2qucl"]
+[ext_resource type="FontFile" uid="uid://b2wro41oedbnf" path="res://assets/fonts/PressStart2P-Regular.ttf" id="2_2qucl"]
+
+[node name="OpeningCredits" type="Control" unique_id=1465504011]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2qucl")
+
+[node name="Background" type="ColorRect" parent="." unique_id=78899755]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="CreditText" type="Label" parent="." unique_id=338062602]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_2qucl")
+theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2

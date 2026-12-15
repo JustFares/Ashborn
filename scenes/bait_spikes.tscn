@@ -1,0 +1,108 @@
+[gd_scene format=3 uid="uid://emwumistvtxy"]
+
+[ext_resource type="Script" uid="uid://cf34hdtl0yaai" path="res://scripts/bait_spikes.gd" id="1_0ssic"]
+[ext_resource type="Texture2D" uid="uid://uame86wuhu3t" path="res://assets/sprites/traps/Spike_twil.png" id="2_0ssic"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vyjsb"]
+atlas = ExtResource("2_0ssic")
+region = Rect2(0, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u7ktq"]
+atlas = ExtResource("2_0ssic")
+region = Rect2(48, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5na2r"]
+atlas = ExtResource("2_0ssic")
+region = Rect2(96, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a3yuj"]
+atlas = ExtResource("2_0ssic")
+region = Rect2(144, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hwy6a"]
+atlas = ExtResource("2_0ssic")
+region = Rect2(192, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rjh6p"]
+atlas = ExtResource("2_0ssic")
+region = Rect2(240, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6euhr"]
+atlas = ExtResource("2_0ssic")
+region = Rect2(288, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ho6y0"]
+atlas = ExtResource("2_0ssic")
+region = Rect2(336, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_so2uh"]
+atlas = ExtResource("2_0ssic")
+region = Rect2(384, 0, 48, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_021a6"]
+atlas = ExtResource("2_0ssic")
+region = Rect2(432, 0, 48, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2xn2x"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vyjsb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u7ktq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5na2r")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a3yuj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hwy6a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rjh6p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6euhr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ho6y0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_so2uh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_021a6")
+}],
+"loop": false,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="BaitSpikes" type="Node2D" unique_id=848760270]
+script = ExtResource("1_0ssic")
+warning_time = 0.4
+rise_time = 0.2
+up_time = 1.5
+retrigger_if_inside = false
+trigger_size = Vector2(60, 40)
+danger_size = Vector2(45, 30)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1942986526]
+sprite_frames = SubResource("SpriteFrames_2xn2x")
+frame_progress = 1.0
+
+[node name="TriggerZone" type="Area2D" parent="." unique_id=300391811]
+collision_layer = 0
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TriggerZone" unique_id=1786781992]
+position = Vector2(0, -3)
+
+[node name="Hazard" type="Area2D" parent="." unique_id=1084274667]
+collision_layer = 0
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hazard" unique_id=142804740]

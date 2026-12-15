@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cna7iiv2o4hdj"
+path="res://.godot/imported/Week 35 - Reverence ENDLESS.ogg-1f5c432cba12cba47fc8272c8c67999a.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/Week 35 - Reverence ENDLESS.ogg"
+dest_files=["res://.godot/imported/Week 35 - Reverence ENDLESS.ogg-1f5c432cba12cba47fc8272c8c67999a.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
